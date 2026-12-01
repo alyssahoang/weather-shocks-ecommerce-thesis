@@ -1,0 +1,6 @@
+metric,value
+Shared threshold (non-created orders per category),50
+Categories in shared support table,74
+Categories kept in shared base,59
+Non-created orders before shared category filter,"99,436"
+Non-created orders after shared category filter,"98,341"

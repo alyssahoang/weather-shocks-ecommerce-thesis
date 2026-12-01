@@ -1,0 +1,3 @@
+term,n_specs,n_positive,n_negative,dominant_sign_count,all_same_sign
+heavy20,3,0,3,3,TRUE
+iws_ge8,3,0,3,3,TRUE

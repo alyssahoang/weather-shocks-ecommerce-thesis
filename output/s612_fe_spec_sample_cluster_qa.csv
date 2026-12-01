@@ -1,0 +1,3 @@
+model,n_re_obs,n_seller_clusters,n_customer_state_clusters,enough_clusters_two_way,n_fe1,n_fe2,n_fe3,same_sample_fe_specs
+M6,42792,1672,27,FALSE,42792,42792,42479,FALSE
+M7,42792,1672,27,FALSE,42792,42792,42479,FALSE

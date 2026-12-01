@@ -1,0 +1,7 @@
+spec_group,spec_id,term,direction,beta,se,p_value,stars,pct_effect,n_obs,pseudo_r2
+IWS threshold sweep,"IWS(3,20)",heavy20,Negative,-0.0864,0.034,0.01099,*,-8.275,"43,681",0.526
+IWS threshold sweep,"IWS(3,20)",iws_ge8,Negative,-0.1548,0.0968,0.1096,,-14.341,"43,681",0.526
+IWS threshold sweep,"IWS(3,25)",heavy20,Negative,-0.0865,0.0354,0.01455,*,-8.286,"43,681",0.526
+IWS threshold sweep,"IWS(3,25)",iws_ge8,Negative,-0.1592,0.142,0.26212,,-14.721,"43,681",0.526
+IWS threshold sweep,"IWS(3,30)",heavy20,Negative,-0.0899,0.0364,0.01351,*,-8.593,"43,681",0.526
+IWS threshold sweep,"IWS(3,30)",iws_ge8,Negative,-0.0242,0.2218,0.91326,,-2.387,"43,681",0.526

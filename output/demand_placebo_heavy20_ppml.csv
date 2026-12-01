@@ -1,0 +1,11 @@
+metric,Permuted within city,Reassigned within month,Lead-only placebo (t+5)
+Placebo heavy20 coefficient,-0.0098,0.0220,0.0706*
+Standard error,(0.0351),(0.0378),(0.0358)
+Approx. percent effect,-0.97%,2.22%,7.32%
+P-value,0.781,0.561,0.0483
+Observations,"43,681","43,681","43,076"
+Pseudo R2,0.526,0.526,0.527
+City FE,Yes,Yes,Yes
+Date FE,Yes,Yes,Yes
+Offset: log(population_2017),Yes,Yes,Yes
+SE clustered by,Two-way cluster: cd_geocod + order_date,Two-way cluster: cd_geocod + order_date,Two-way cluster: cd_geocod + order_date

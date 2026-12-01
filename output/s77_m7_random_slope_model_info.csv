@@ -1,0 +1,3 @@
+model,n_obs,AIC,BIC,singular
+M7 main,"42,792",64594.24,64940.81,FALSE
+M7 + seller random slope,"42,792",59338.94,59867.45,FALSE

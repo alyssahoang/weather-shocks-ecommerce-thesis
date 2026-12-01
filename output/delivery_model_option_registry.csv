@@ -1,0 +1,4 @@
+option_id,option_label,sample_object,sample_window,n_obs,design_goal
+main_2017,Main notebook ladder,orders_mod + delivery_sample_2017_weather,2017,42792,Use the 2017 structural ladder for M0-M5 and the canonical 2017 weather lane for M6-M8.
+reference_2016_2018,Reference refit on 2016-2018,delivery_unified_sample_2016_2018,2016-2018,42792,Retained reference refit of the full M0-M8 ladder on the weather-complete 2016-2018 sample.
+comparison_2017_weather_complete,Comparison refit on 2017 weather-complete sample,delivery_unified_sample_2017_same_support,2017_same_support,42792,Retained comparison refit of the full M0-M8 ladder on the canonical 2017 weather-complete sample.

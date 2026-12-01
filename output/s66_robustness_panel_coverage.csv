@@ -1,0 +1,9 @@
+lane,panel,n_rows
+demand,A,9
+demand,B,3
+demand,C,7
+demand,D,5
+delivery,A,78
+delivery,B,6
+delivery,C,6
+delivery,D,109

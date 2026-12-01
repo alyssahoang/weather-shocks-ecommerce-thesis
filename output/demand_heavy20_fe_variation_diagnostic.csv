@@ -1,0 +1,6 @@
+check,value
+F-statistic: heavy20 ~ city FE + date FE,"12.08 (df=484,43680)"
+F-test p-value,0
+Within-FE SD of heavy20 residual,0.1780
+Residual SD / raw SD ratio,0.939
+Weak-variation flag (F < 10),NO

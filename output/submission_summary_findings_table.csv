@@ -1,0 +1,12 @@
+block,indicator,estimate_beta,approx_percent_effect,support_note
+Demand (CIPE),heavy20 -> online orders per capita,-0.086,-8.29%,From PPML with city/date fixed effects and log-population offset (main weather baseline).
+Demand (CIPE),IWS>=8 bin -> online orders per capita,-0.159,-14.72%,From PPML main weather baseline with IWS bins (ref=0) and log-population offset.
+Demand falsification,Panel D neighbor heavy20 placebo,0.037,3.74%,Panel D placebo beta=0.037 (p=0.432); own-city heavy20 remains -0.109 (p=0.031).
+Demand heterogeneity,Regions with significant heavy20 effects,not_applicable,not_applicable,2 of 5 regions show starred heavy-rain coefficients.
+Delivery (AMS M7),heavy20 -> log lead time (M6 clean),-0.056,-5.42%,M6 clean weather main effects (no mediator controls).
+Delivery (AMS M7),heavy20 -> log lead time (M7 interacted),-0.056,-5.42%,M7 weather × cluster interactions (descriptive).
+Delivery weather (AMS M7),heavy20 -> log lead time,-0.056,-5.42%,Baseline heavy20 term in interacted M7.
+Delivery weather (AMS M7),IWS>=8 bin -> log lead time,-0.203,-18.41%,Main IWS>=8 term in interacted M7.
+Delivery weather heterogeneity,heavy20 effect range across clusters,not_applicable,not_applicable,Implied range: -8.80% to 2.62% across preclusters.
+Delivery weather heterogeneity,IWS>=8 effect range across clusters,not_applicable,not_applicable,Implied range: -18.41% to 4.42% across preclusters.
+Robustness,Section 6 robustness diagnostics,not_applicable,not_applicable,"Section 6 diagnostics: max |delta| = 0.160, regional sign stability = 50.0%, bootstrap/Wald overlap = 100.0%."

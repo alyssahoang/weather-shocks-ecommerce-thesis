@@ -1,0 +1,7 @@
+lane,panel,family,scope,subgroup,specification,term,beta,se,p_value,p_adj_bh,approx_pct,n_obs,support_flag,notes
+delivery,B_sample_restrictions,heavy_dummy,pooled,all,M7 variants,heavy20,-0.05574674582291695,NA,NA,NA,-5.422137204894161,NA,ok,Compare M7 main vs trim/no-weather/seller-only
+delivery,B_sample_restrictions,iws_bin,pooled,all,M7 variants,iws3_25_bin>=8,-0.2034200872553025,NA,NA,NA,-18.406459464481994,NA,ok,Compare M7 main vs trim/no-weather/seller-only
+delivery,B_sample_restrictions,continuous,pooled,all,M7 variants,temp_c,0.0262803106020955,NA,NA,NA,2.662868304830579,NA,ok,Compare M7 main vs trim/no-weather/seller-only
+delivery,B_sample_restrictions,continuous,pooled,all,M7 variants,temp_sq,-6.540280568498628e-4,NA,NA,NA,-0.06538142271197422,NA,ok,Compare M7 main vs trim/no-weather/seller-only
+delivery,B_sample_restrictions,heavy_dummy,pooled,all,M7 variants,heavy20:precluster2,0.08165072546158975,NA,NA,NA,8.507675395374271,NA,ok,Compare M7 main vs trim/no-weather/seller-only
+delivery,B_sample_restrictions,iws_bin,pooled,all,M7 variants,iws3_25_bin>=8:precluster2,0.0998220867371485,NA,NA,NA,10.49743110016259,NA,ok,Compare M7 main vs trim/no-weather/seller-only

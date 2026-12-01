@@ -1,0 +1,5 @@
+insight,evidence,implication
+Demand reacts more than observed delivery speed on average,Demand heavy20 ~= -8.3% vs delivery heavy20 ~= -5.4% (log-scale approximation).,Demand-side weather management is critical during storm windows.
+Infrastructure/routing channel dominates delivery outcomes,Heavy rain term -0.056 in delivery M7; weather effects are secondary to routing and shipment structure.,Target routing and freight bottlenecks before broad weather-proofing investments.
+Weather-delivery effects are concentrated in fragile regimes/cells,Region-specific and precluster interaction blocks show non-uniform weather responses.,Operational interventions should be targeted by region x shipment regime.
+Adaptation signal remains weak in pooled demand interaction,"Adaptation PPML: heavy20 beta=-0.088 (p=0.00638), interaction beta=0.034 (p=0.194). Adaptation-consistent pattern requires negative shock slope + positive interaction.",Treat adaptation as unresolved and avoid strong long-run adaptation claims.

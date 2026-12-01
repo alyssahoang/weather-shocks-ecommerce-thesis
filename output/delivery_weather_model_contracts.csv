@@ -1,0 +1,4 @@
+model_block,sample_object,sample_window,n_obs,purpose
+M0-M5 structural ladder,orders_mod,2016-2018,94868,Structural delivery ladder without weather
+M6-M8 weather canonical,delivery_sample_2017_weather,2017,42792,Canonical delivery weather estimation sample
+Legacy weather comparability,orders_mod_2016_2018_weather,2016-2018,94868,Appendix-only delivery weather comparability

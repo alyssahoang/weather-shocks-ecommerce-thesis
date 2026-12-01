@@ -1,0 +1,10 @@
+model,group,component,variance,sd
+M6,Residual,Intercept/Residual,0.2522,0.5022
+M6,customer_state,(Intercept),0.07216,0.26863
+M6,seller_id,(Intercept),0.05635,0.23738
+M7,Residual,Intercept/Residual,0.25212,0.50212
+M7,customer_state,(Intercept),0.0721,0.26852
+M7,seller_id,(Intercept),0.05638,0.23744
+M8,Residual,Intercept/Residual,0.25212,0.50211
+M8,customer_state,(Intercept),0.07207,0.26845
+M8,seller_id,(Intercept),0.05637,0.23741

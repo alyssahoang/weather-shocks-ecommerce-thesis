@@ -1,0 +1,5 @@
+term,m7_main,m7_seller_slope,delta
+is_same_stateTRUE,NA,-0.2717,NA
+z_log_freight,NA,0.2951,NA
+heavy20,-0.0557,-0.023,0.0327
+iws3_25_bin>=8,-0.2034,-0.2531,-0.0496

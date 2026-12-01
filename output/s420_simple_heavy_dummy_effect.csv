@@ -1,0 +1,2 @@
+model,rhs,term,beta,se,p_value,approx_pct,n_obs,pseudo_r2
+heavy_dummy,heavy20 + temp_c + temp_sq,heavy20,-0.0848,0.0322,0.00835,-8.134,"43,681",0.526

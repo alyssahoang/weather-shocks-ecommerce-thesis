@@ -1,0 +1,10 @@
+metric,value
+heavy20 beta (PPML main),-0.086
+SE,0.035
+p-value,0.0145
+Rate ratio exp(beta),0.917
+Percent effect exp(beta)-1,-8.29%
+No-rain baseline mean orders per city-day,0.612
+Heavy-rain implied mean orders per city-day,0.561
+No-rain baseline mean orders per million,0.86
+Heavy-rain implied mean orders per million,0.78

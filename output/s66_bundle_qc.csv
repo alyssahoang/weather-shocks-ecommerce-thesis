@@ -1,0 +1,5 @@
+check,value
+Demand export unique-key duplicates,0
+Delivery export unique-key duplicates,0
+Delivery canonical sample year check,PASS
+Demand panel balanced-row check,PASS

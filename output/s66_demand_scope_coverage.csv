@@ -1,0 +1,17 @@
+family,scope,n_rows
+continuous,adaptation,2
+continuous,macro_category,18
+continuous,pooled,1
+continuous,region,5
+heavy_dummy,adaptation,2
+heavy_dummy,macro_category,18
+heavy_dummy,pooled,1
+heavy_dummy,region,5
+iws_bin,adaptation,2
+iws_bin,macro_category,72
+iws_bin,pooled,4
+iws_bin,region,20
+rainbin,adaptation,2
+rainbin,macro_category,54
+rainbin,pooled,3
+rainbin,region,15

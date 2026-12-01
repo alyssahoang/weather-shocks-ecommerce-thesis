@@ -1,0 +1,8 @@
+model,term,beta,se,p_value,approx_pct,n_obs,fit_metric
+PPML city+date FE (main),heavy20,-0.0865,0.0354,0.0145,-8.286,"43,681",0.526
+PPML city+month FE,heavy20,-0.0663,0.0568,0.244,-6.411,"44,165",0.5
+PPML city FE only,heavy20,-0.1225,0.0877,0.162,-11.533,"44,165",0.457
+"PPML city+date FE, holidays dropped",heavy20,-0.0808,0.0348,0.0203,-7.762,"42,713",0.527
+PPML city+date FE (main),iws_ge8,-0.1592,0.142,0.262,-14.721,"43,681",0.526
+PPML city+month FE,iws_ge8,0.0765,0.2602,0.769,7.949,"44,165",0.5
+PPML city FE only,iws_ge8,-0.8149,0.1269,1.33e-10,-55.731,"44,165",0.457

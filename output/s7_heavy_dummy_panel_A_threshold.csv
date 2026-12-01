@@ -1,0 +1,4 @@
+panel,specification,term,beta,se,p_value,approx_pct,n_obs
+A_threshold_15_20_25,heavy15 + temp + temp_sq,heavy_dummy,-0.04371012305321829,NA,NA,-4.277,43681
+A_threshold_15_20_25,heavy20 + temp + temp_sq,heavy_dummy,-0.0848364497494983,NA,NA,-8.134,43681
+A_threshold_15_20_25,heavy25 + temp + temp_sq,heavy_dummy,-0.09723598692945282,NA,NA,-9.266,43681

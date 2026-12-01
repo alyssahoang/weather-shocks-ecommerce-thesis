@@ -1,0 +1,6 @@
+panel,specification,term,beta,se,p_value,approx_pct,n_obs
+D_placebo_and_spillover,Permuted within city,Permuted within city,-0.0098,NA,0.781,-0.97,NA
+D_placebo_and_spillover,Reassigned within month,Reassigned within month,0.022,NA,0.561,2.22,NA
+D_placebo_and_spillover,Lead-only placebo (t+5),Lead-only placebo (t+5),0.0706,NA,0.0483,7.32,NA
+D_placebo_and_spillover,Own-city heavy20,Own-city heavy20,-0.1091,0.0506,0.031,-10.33,43681
+D_placebo_and_spillover,Nearest-neighbor heavy20,Nearest-neighbor heavy20,0.0367,0.0467,0.432,3.74,43681

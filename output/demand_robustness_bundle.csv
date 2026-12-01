@@ -1,0 +1,25 @@
+lane,panel,family,scope,subgroup,specification,term,beta,se,p_value,p_adj_bh,approx_pct,n_obs,support_flag,notes
+demand,A_threshold_coding,heavy_dummy,pooled,all,heavy15 + temp + temp_sq,heavy_threshold,-0.04371012305321829,NA,NA,NA,-4.277,43681,ok,Heavy threshold sweep
+demand,A_threshold_coding,heavy_dummy,pooled,all,heavy20 + temp + temp_sq,heavy_threshold,-0.0848364497494983,NA,NA,NA,-8.134,43681,ok,Heavy threshold sweep
+demand,A_threshold_coding,heavy_dummy,pooled,all,heavy25 + temp + temp_sq,heavy_threshold,-0.09723598692945282,NA,NA,NA,-9.266,43681,ok,Heavy threshold sweep
+demand,A_threshold_coding,heavy_dummy,pooled,all,"IWS(3,20)",heavy20,-0.0864,0.034,0.01099,0.050925,-8.275,43681,ok,IWS threshold sweep
+demand,A_threshold_coding,iws_bin,pooled,all,"IWS(3,20)",iws_ge8,-0.1548,0.0968,0.1096,0.1918,-14.341,43681,ok,IWS threshold sweep
+demand,A_threshold_coding,heavy_dummy,pooled,all,"IWS(3,25)",heavy20,-0.0865,0.0354,0.01455,0.050925,-8.286,43681,ok,IWS threshold sweep
+demand,A_threshold_coding,iws_bin,pooled,all,"IWS(3,25)",iws_ge8,-0.1592,0.142,0.26212,0.3440325,-14.721,43681,ok,IWS threshold sweep
+demand,A_threshold_coding,heavy_dummy,pooled,all,"IWS(3,30)",heavy20,-0.0899,0.0364,0.01351,0.050925,-8.593,43681,ok,IWS threshold sweep
+demand,A_threshold_coding,iws_bin,pooled,all,"IWS(3,30)",iws_ge8,-0.0242,0.2218,0.91326,0.91326,-2.387,43681,ok,IWS threshold sweep
+demand,B_sample_restrictions,heavy_dummy,pooled,all,"Main PPML (city+date FE, rain-first)",heavy20,-0.08649951013017261,0.03539969361260225,0.01454516103999442,0.050925,-8.286400193815135,43681,ok,Main/no-holiday/drop-extreme
+demand,B_sample_restrictions,heavy_dummy,pooled,all,No-holiday PPML (city+date FE),heavy20,-0.08079514124337696,0.03480404614024326,0.020263672126215018,0.053287499999999995,-7.7617369750173415,42713,ok,Main/no-holiday/drop-extreme
+demand,B_sample_restrictions,heavy_dummy,pooled,all,Drop top-1% rain days,heavy20,-0.09455467067775272,0.042233277128784684,0.025164601730177136,0.058717404037079986,-9.022200491320065,43243,ok,Main/no-holiday/drop-extreme
+demand,C_fe_scale,heavy_dummy,pooled,all,PPML city+date FE (main),heavy20,-0.0865,0.0354,0.0145,0.050925,-8.286,43681,ok,Alternative FE grid
+demand,C_fe_scale,heavy_dummy,pooled,all,PPML city+month FE,heavy20,-0.0663,0.0568,0.244,0.3440325,-6.411,44165,ok,Alternative FE grid
+demand,C_fe_scale,heavy_dummy,pooled,all,PPML city FE only,heavy20,-0.1225,0.0877,0.162,0.2616923076923077,-11.533,44165,ok,Alternative FE grid
+demand,C_fe_scale,heavy_dummy,pooled,all,"PPML city+date FE, holidays dropped",heavy20,-0.0808,0.0348,0.0203,0.053287499999999995,-7.762,42713,ok,Alternative FE grid
+demand,C_fe_scale,iws_bin,pooled,all,PPML city+date FE (main),iws_ge8,-0.1592,0.142,0.262,0.3440325,-14.721,43681,ok,Alternative FE grid
+demand,C_fe_scale,iws_bin,pooled,all,PPML city+month FE,iws_ge8,0.0765,0.2602,0.769,0.8200500000000001,7.949,44165,ok,Alternative FE grid
+demand,C_fe_scale,iws_bin,pooled,all,PPML city FE only,iws_ge8,-0.8149,0.1269,1.33e-10,2.793e-9,-55.731,44165,ok,Alternative FE grid
+demand,D_falsification,heavy_dummy,pooled,all,Permuted within city,Permuted within city,-0.0098,NA,0.781,0.8200500000000001,-0.97,NA,ok,Placebo
+demand,D_falsification,heavy_dummy,pooled,all,Reassigned within month,Reassigned within month,0.022,NA,0.561,0.6545000000000001,2.22,NA,ok,Placebo
+demand,D_falsification,heavy_dummy,pooled,all,Lead-only placebo (t+5),Lead-only placebo (t+5),0.0706,NA,0.0483,0.09220909090909092,7.32,NA,ok,Placebo
+demand,D_falsification,heavy_dummy,pooled,all,Own-city heavy20,Own-city heavy20,-0.1091,0.0506,0.031,0.0651,-10.33,43681,ok,Neighbor spillover placebo
+demand,D_falsification,heavy_dummy,pooled,all,Nearest-neighbor heavy20,Nearest-neighbor heavy20,0.0367,0.0467,0.432,0.5336470588235295,3.74,43681,ok,Neighbor spillover placebo

@@ -1,0 +1,4 @@
+component,estimate_cell,effect_scale,point_effect,baseline
+Total effect (PPML main),-0.0865* (0.0354),Percent effect on conditional mean,-8.29,No-rain mean orders/city-day = 0.612
+Extensive margin (FE-LPM on I[orders>0]),-0.0163 (0.0101),Percentage-point effect on P(orders>0),-1.63,No-rain P(orders>0) = 27.4%
+Intensive margin (PPML on orders>0; descriptive),-0.0591 (0.0352),Percent effect on conditional mean among positive days,-5.74,Conditioned on orders > 0

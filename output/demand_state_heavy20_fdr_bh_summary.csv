@@ -1,0 +1,5 @@
+metric,value
+States attempted,22
+States with estimable heavy20 coefficient,10
+States with raw p < 0.05,4
+States surviving BH FDR < 0.10,3

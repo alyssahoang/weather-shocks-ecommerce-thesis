@@ -1,0 +1,6 @@
+rq,short_answer,key_evidence
+Main RQ,"Weather effects vary across both demand and delivery channels, with meaningful logistics-mediated heterogeneity.",Section 4.2 + Section 5.3 + Section 5.4
+SQ1: Average demand effect,Heavy rain baseline effect on per-capita order rate is -8.29% (PPML approximation).,M_ID main PPML heavy20 coefficient
+SQ2: Logistics mechanism and heterogeneity,"Differences appear across regions, shipment regimes, and delivery-friction conditions.",Region models + M7 weather x precluster + demand crossover terms
+SQ3: Demand adaptation to weather risk,Demand adaptation interaction estimated in Section 4.5 using historical rainfall exposure metrics.,Section 4.5: heavy20 x historical-rainfall exposure PPML
+Additional heterogeneity check (H3),"Weather-demand interactions differ across selected category groups, with mixed precision.",M11: weather x hedonic/category interactions

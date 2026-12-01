@@ -1,0 +1,8 @@
+lane,panel,family,scope,subgroup,specification,term,beta,se,p_value,p_adj_bh,approx_pct,n_obs,support_flag,notes
+demand,C_fe_scale,heavy_dummy,pooled,all,PPML city+date FE (main),heavy20,-0.0865,0.0354,0.0145,NA,-8.286,43681,ok,Alternative FE grid
+demand,C_fe_scale,heavy_dummy,pooled,all,PPML city+month FE,heavy20,-0.0663,0.0568,0.244,NA,-6.411,44165,ok,Alternative FE grid
+demand,C_fe_scale,heavy_dummy,pooled,all,PPML city FE only,heavy20,-0.1225,0.0877,0.162,NA,-11.533,44165,ok,Alternative FE grid
+demand,C_fe_scale,heavy_dummy,pooled,all,"PPML city+date FE, holidays dropped",heavy20,-0.0808,0.0348,0.0203,NA,-7.762,42713,ok,Alternative FE grid
+demand,C_fe_scale,iws_bin,pooled,all,PPML city+date FE (main),iws_ge8,-0.1592,0.142,0.262,NA,-14.721,43681,ok,Alternative FE grid
+demand,C_fe_scale,iws_bin,pooled,all,PPML city+month FE,iws_ge8,0.0765,0.2602,0.769,NA,7.949,44165,ok,Alternative FE grid
+demand,C_fe_scale,iws_bin,pooled,all,PPML city FE only,iws_ge8,-0.8149,0.1269,1.33e-10,NA,-55.731,44165,ok,Alternative FE grid

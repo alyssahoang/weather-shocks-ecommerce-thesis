@@ -1,0 +1,7 @@
+model,fe_spec,heavy20_lead5_est,heavy20_lead5_p,iws_lead_ge8_est,iws_lead_ge8_p,heavy20_lead_sig_5pct,iws_lead_sig_5pct
+M6,FE1_customer_state,-0.0511,0.0107,-0.0073,0.943,TRUE,FALSE
+M6,FE2_seller_state,-0.0343,0.136,-0.0132,0.903,FALSE,FALSE
+M6,FE3_seller_customer,-0.0542,0.0736,5e-4,0.995,FALSE,FALSE
+M7,FE1_customer_state,-0.039,0.293,0.1807,0.177,FALSE,FALSE
+M7,FE2_seller_state,-0.0304,0.336,0.2837,0.0408,FALSE,TRUE
+M7,FE3_seller_customer,-0.0325,0.449,0.0439,0.693,FALSE,FALSE

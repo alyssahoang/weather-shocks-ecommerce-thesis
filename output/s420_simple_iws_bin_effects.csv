@@ -1,0 +1,5 @@
+model,rhs,term,iws_bin,beta,se,p_value,approx_pct,n_obs,pseudo_r2
+iws_bin,"i(iws3_25_bin, ref = '0') + temp_c + temp_sq",iws3_25_bin::1,1,0.0102,0.0402,0.801,1.021,"43,681",0.526
+iws_bin,"i(iws3_25_bin, ref = '0') + temp_c + temp_sq",iws3_25_bin::2-3,2-3,-0.013,0.0474,0.783,-1.295,"43,681",0.526
+iws_bin,"i(iws3_25_bin, ref = '0') + temp_c + temp_sq",iws3_25_bin::4-7,4-7,-0.0175,0.0519,0.736,-1.736,"43,681",0.526
+iws_bin,"i(iws3_25_bin, ref = '0') + temp_c + temp_sq",iws3_25_bin::>=8,>=8,-0.1799,0.1441,0.212,-16.466,"43,681",0.526

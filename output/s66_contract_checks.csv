@@ -1,0 +1,3 @@
+check,expected,observed,verdict
+Delivery canonical year,2017 only,2017,PASS
+Demand city-day balanced rows,n_cities x 365,44165,PASS

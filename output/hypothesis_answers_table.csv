@@ -1,0 +1,5 @@
+hypothesis,statement_short,evidence_model_terms,assessment,notes
+H1,Adverse weather shocks reduce city-day online demand.,M_ID: heavy20 + IWS bins,Supported,"heavy20 beta=-0.086, p=0.0145; IWS signs are also negative in main PPML."
+H2,Weather effects are stronger where logistics frictions/infrastructure constraints are higher.,M7: 2017 weather x precluster heterogeneity on the delivery lane,Partially supported,Routing/freight gradients are strong; weather effects vary by cluster regime and slower logistics cells.
+H3,Weather responses differ by product type/behavioral channel.,M11: heavy20:is_hedonic and weather-bin x is_hedonic,Not supported,Interaction significance check based on heavy20/IWS x is_hedonic terms.
+H4,Weather effects are weaker in historically wetter cities (long-run adaptation).,M_ID_ADAPT: heavy20 + heavy20:z_mean_annual_precip (city FE + date FE PPML),Not supported,"Adaptation PPML: heavy20 beta=-0.088 (p=0.00638), interaction beta=0.034 (p=0.194). Adaptation-consistent pattern requires negative shock slope + positive interaction."

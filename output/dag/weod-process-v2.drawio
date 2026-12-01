@@ -1,0 +1,370 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36" pages="1">
+  <diagram id="weod-v2-main" name="Page-1">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- ============================================================ -->
+        <!-- SWIMLANE 1: RESEARCH DESIGN                                  -->
+        <!-- ============================================================ -->
+        <mxCell id="swimlane-design" value="" style="swimlane;horizontal=0;startSize=40;fillColor=#f5f5f5;strokeColor=#666666;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="60" width="320" height="1040" as="geometry" />
+        </mxCell>
+
+        <!-- Research Problem -->
+        <mxCell id="box-research-problem" value="&lt;b&gt;Research Problem&lt;/b&gt;&lt;div&gt;Weather shocks &amp;times; logistics frictions &amp;rarr; online demand in Brazil&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;align=center;" vertex="1" parent="swimlane-design">
+          <mxGeometry x="30" y="70" width="260" height="70" as="geometry" />
+        </mxCell>
+
+        <!-- Research Questions -->
+        <mxCell id="box-rq" value="&lt;b&gt;Research Questions&lt;/b&gt;&lt;div&gt;SQ1: Avg demand effect (city-day)&lt;/div&gt;&lt;div&gt;SQ2: Mechanisms &amp;amp; logistics heterogeneity&lt;/div&gt;&lt;div&gt;SQ3: Product-type &amp;amp; behavioural channels&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;align=left;spacingLeft=10;" vertex="1" parent="swimlane-design">
+          <mxGeometry x="30" y="170" width="260" height="85" as="geometry" />
+        </mxCell>
+
+        <!-- Hypotheses -->
+        <mxCell id="box-hypotheses" value="&lt;b&gt;Hypotheses&lt;/b&gt;&lt;div&gt;H1: Adverse weather &amp;darr; demand&lt;/div&gt;&lt;div&gt;H2: Logistics frictions amplify weather effects&lt;/div&gt;&lt;div&gt;H3: Hedonic vs. utilitarian differ&lt;/div&gt;&lt;div&gt;H4: Historical exposure &amp;darr; sensitivity&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;align=left;spacingLeft=10;" vertex="1" parent="swimlane-design">
+          <mxGeometry x="30" y="280" width="260" height="100" as="geometry" />
+        </mxCell>
+
+        <!-- Causal DAG -->
+        <mxCell id="box-dag" value="&lt;b&gt;Causal DAG&lt;/b&gt;&lt;div&gt;Weather &amp;rarr; Demand (direct)&lt;/div&gt;&lt;div&gt;Weather &amp;rarr; Delivery &amp;rarr; Demand (mediated)&lt;/div&gt;&lt;div&gt;City FE + Date FE block backdoors&lt;/div&gt;&lt;div&gt;Temp controls soak up seasonality&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;align=left;spacingLeft=10;" vertex="1" parent="swimlane-design">
+          <mxGeometry x="30" y="410" width="260" height="95" as="geometry" />
+        </mxCell>
+
+        <!-- Estimands -->
+        <mxCell id="box-estimands" value="&lt;b&gt;Causal Estimands&lt;/b&gt;&lt;div&gt;Demand: PPML semi-elasticity (H1)&lt;/div&gt;&lt;div&gt;Delivery: Mixed-effects % change (H2)&lt;/div&gt;&lt;div&gt;Interaction: Heterogeneous treatment (H3, H4)&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;align=left;spacingLeft=10;" vertex="1" parent="swimlane-design">
+          <mxGeometry x="30" y="535" width="260" height="85" as="geometry" />
+        </mxCell>
+
+        <!-- Identification Assumptions -->
+        <mxCell id="box-id-assumptions" value="&lt;b&gt;Identification Assumptions&lt;/b&gt;&lt;div&gt;&amp;bull; As-if random shock timing (cond. on FE)&lt;/div&gt;&lt;div&gt;&amp;bull; No anticipation / pre-trends&lt;/div&gt;&lt;div&gt;&amp;bull; Stable composition (2017 panel)&lt;/div&gt;&lt;div&gt;&amp;bull; Parallel trends (event-time DID)&lt;/div&gt;&lt;div&gt;&amp;bull; No unobserved confounders (exogeneity)&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;align=left;spacingLeft=10;" vertex="1" parent="swimlane-design">
+          <mxGeometry x="30" y="650" width="260" height="125" as="geometry" />
+        </mxCell>
+
+        <!-- Reading Guide -->
+        <mxCell id="box-reading-guide" value="&lt;b&gt;Reading Guide&lt;/b&gt;&lt;div&gt;10 min: Sec. 4.2, 5.5, 7.1&lt;/div&gt;&lt;div&gt;+ validity: Sec. 4.1, 6.4&lt;/div&gt;&lt;div&gt;+ delivery: Sec. 5.2-5.4&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e2e2e2;strokeColor=#666666;fontSize=11;align=left;spacingLeft=10;" vertex="1" parent="swimlane-design">
+          <mxGeometry x="30" y="800" width="260" height="70" as="geometry" />
+        </mxCell>
+
+        <!-- ============================================================ -->
+        <!-- SWIMLANE 2: DATA CONSTRUCTION                                -->
+        <!-- ============================================================ -->
+        <mxCell id="swimlane-data" value="" style="swimlane;horizontal=0;startSize=40;fillColor=#f5f5f5;strokeColor=#666666;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="360" y="60" width="320" height="1040" as="geometry" />
+        </mxCell>
+
+        <!-- Data Sources -->
+        <mxCell id="box-sources" value="&lt;b&gt;Data Sources&lt;/b&gt;&lt;div&gt;&amp;bull; Olist marketplace (2016-2018)&lt;/div&gt;&lt;div&gt;&amp;bull; OpenMeteo weather (2007-2018)&lt;/div&gt;&lt;div&gt;&amp;bull; IBGE city population (2017)&lt;/div&gt;&lt;div&gt;&amp;bull; Category mapping (hedonic/utilitarian)&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;align=left;spacingLeft=10;" vertex="1" parent="swimlane-data">
+          <mxGeometry x="30" y="70" width="260" height="95" as="geometry" />
+        </mxCell>
+
+        <!-- Sample Cleaning -->
+        <mxCell id="box-cleaning" value="&lt;b&gt;Sample Cleaning&lt;/b&gt;&lt;div&gt;1. Keep status = delivered &amp;amp; valid timestamps&lt;/div&gt;&lt;div&gt;   &amp;mdash; Drop ~3,221 (3.3%)&lt;/div&gt;&lt;div&gt;2. Keep lead_time &amp;gt; 0 &amp;amp; single-seller&lt;/div&gt;&lt;div&gt;   &amp;mdash; Drop ~1,540 (1.6%)&lt;/div&gt;&lt;div&gt;3. Keep cities active all 12 months of 2017&lt;/div&gt;&lt;div&gt;   &amp;mdash; Drop inactive cities (~15k obs)&lt;/div&gt;&lt;div&gt;4. Restrict to 2017 for core demand panel&lt;/div&gt;&lt;div&gt;   &amp;mdash; 126 cities retained&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;align=left;spacingLeft=10;" vertex="1" parent="swimlane-data">
+          <mxGeometry x="30" y="190" width="260" height="165" as="geometry" />
+        </mxCell>
+
+        <!-- Weather Features -->
+        <mxCell id="box-weather" value="&lt;b&gt;Weather Feature Construction&lt;/b&gt;&lt;div&gt;&amp;bull; Heavy rain (&amp;ge; 20mm/day): heavy20&lt;/div&gt;&lt;div&gt;&amp;bull; Intense Wet Spell bins: IWSbin&lt;/div&gt;&lt;div&gt;&amp;bull; Hot-Dry Spell bins: HDSbin&lt;/div&gt;&lt;div&gt;&amp;bull; Rain streaks (consecutive days)&lt;/div&gt;&lt;div&gt;&amp;bull; Historical exposure (2007-2016)&lt;/div&gt;&lt;div&gt;&amp;bull; Daily mean temperature + temp&amp;sup2;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;align=left;spacingLeft=10;" vertex="1" parent="swimlane-data">
+          <mxGeometry x="30" y="380" width="260" height="120" as="geometry" />
+        </mxCell>
+
+        <!-- Product Type -->
+        <mxCell id="box-product" value="&lt;b&gt;Product-Type Construction&lt;/b&gt;&lt;div&gt;Macro-category mapping&lt;/div&gt;&lt;div&gt;Hedonic vs. utilitarian split&lt;/div&gt;&lt;div&gt;Category-day panel for crossover&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;align=left;spacingLeft=10;" vertex="1" parent="swimlane-data">
+          <mxGeometry x="30" y="525" width="260" height="70" as="geometry" />
+        </mxCell>
+
+        <!-- Delivery Data -->
+        <mxCell id="box-delivery-data" value="&lt;b&gt;Delivery Data (2016-2018)&lt;/b&gt;&lt;div&gt;Outcome: log(lead_time)&lt;/div&gt;&lt;div&gt;Features: weight, volume, value, freight, items&lt;/div&gt;&lt;div&gt;Routing: same-state, same-region&lt;/div&gt;&lt;div&gt;Shipment regimes (GMM clustering)&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;align=left;spacingLeft=10;" vertex="1" parent="swimlane-data">
+          <mxGeometry x="30" y="620" width="260" height="100" as="geometry" />
+        </mxCell>
+
+        <!-- Panel Construction -->
+        <mxCell id="box-panel" value="&lt;b&gt;Final Panels&lt;/b&gt;&lt;div&gt;Demand: City &amp;times; Day (126 cities &amp;times; 365 days = 45,990 obs)&lt;/div&gt;&lt;div&gt;Delivery: Order-level (42,190 orders, 2017)&lt;/div&gt;&lt;div&gt;Both merged with weather + population offset&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;align=left;spacingLeft=10;" vertex="1" parent="swimlane-data">
+          <mxGeometry x="30" y="745" width="260" height="85" as="geometry" />
+        </mxCell>
+
+        <!-- ============================================================ -->
+        <!-- SWIMLANE 3: IDENTIFICATION DIAGNOSTICS                       -->
+        <!-- ============================================================ -->
+        <mxCell id="swimlane-diagnostics" value="" style="swimlane;horizontal=0;startSize=40;fillColor=#f5f5f5;strokeColor=#666666;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="680" y="60" width="320" height="1040" as="geometry" />
+        </mxCell>
+
+        <!-- Pre-estimation QA -->
+        <mxCell id="box-preqa" value="&lt;b&gt;Pre-Estimation QA&lt;/b&gt;&lt;div&gt;&amp;bull; Panel freeze: balanced 2017 city-day&lt;/div&gt;&lt;div&gt;&amp;bull; Zero-share &amp;amp; overdispersion check&lt;/div&gt;&lt;div&gt;&amp;bull; Variance/mean ratio, deviance/df&lt;/div&gt;&lt;div&gt;&amp;bull; VIF for multicollinearity&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;align=left;spacingLeft=10;" vertex="1" parent="swimlane-diagnostics">
+          <mxGeometry x="30" y="70" width="260" height="95" as="geometry" />
+        </mxCell>
+
+        <!-- Placebo Tests -->
+        <mxCell id="box-placebo" value="&lt;b&gt;Placebo Timing Tests&lt;/b&gt;&lt;div&gt;&amp;bull; Permute heavy20 within city&lt;/div&gt;&lt;div&gt;&amp;bull; Reassign heavy20 within month&lt;/div&gt;&lt;div&gt;&amp;bull; Lead-only (rain t+5): no effect expected&lt;/div&gt;&lt;div&gt;Expect: near-zero, insignificant coefficients&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;align=left;spacingLeft=10;" vertex="1" parent="swimlane-diagnostics">
+          <mxGeometry x="30" y="190" width="260" height="95" as="geometry" />
+        </mxCell>
+
+        <!-- Event-Time Diagnostics -->
+        <mxCell id="box-eventtime" value="&lt;b&gt;Event-Time Diagnostics&lt;/b&gt;&lt;div&gt;Leads &amp;amp; lags (k = -7..+7) around onset&lt;/div&gt;&lt;div&gt;Test: parallel pre-trends (k &amp;lt; 0)&lt;/div&gt;&lt;div&gt;Test: no anticipation (pre-onset flat)&lt;/div&gt;&lt;div&gt;Test: dynamic response (k &amp;ge; 0)&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;align=left;spacingLeft=10;" vertex="1" parent="swimlane-diagnostics">
+          <mxGeometry x="30" y="310" width="260" height="100" as="geometry" />
+        </mxCell>
+
+        <!-- HonestDiD -->
+        <mxCell id="box-honestdid" value="&lt;b&gt;HonestDiD Sensitivity&lt;/b&gt;&lt;div&gt;Bounds on impact-day (k=0) coefficient&lt;/div&gt;&lt;div&gt;Allow deviation from parallel trends&lt;/div&gt;&lt;div&gt;C-LF method with M-bar grid&lt;/div&gt;&lt;div&gt;Compare: classical Wald vs robust CI&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;align=left;spacingLeft=10;" vertex="1" parent="swimlane-diagnostics">
+          <mxGeometry x="30" y="435" width="260" height="95" as="geometry" />
+        </mxCell>
+
+        <!-- ACI Sidecar (DoWhy) -->
+        <mxCell id="box-aci" value="&lt;b&gt;ACI Sidecar (DoWhy)&lt;/b&gt;&lt;div&gt;DAG-based causal identification audit&lt;/div&gt;&lt;div&gt;Backdoor criterion verification&lt;/div&gt;&lt;div&gt;Refuters: random common cause,&lt;/div&gt;&lt;div&gt;placebo treatment, data subset&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;align=left;spacingLeft=10;" vertex="1" parent="swimlane-diagnostics">
+          <mxGeometry x="30" y="555" width="260" height="95" as="geometry" />
+        </mxCell>
+
+        <!-- Variance Decomposition -->
+        <mxCell id="box-variance" value="&lt;b&gt;Variance Decomposition&lt;/b&gt;&lt;div&gt;Model ladder M0 &amp;rarr; M5 (no weather)&lt;/div&gt;&lt;div&gt;Random intercepts: seller, state&lt;/div&gt;&lt;div&gt;Marginal vs conditional R&amp;sup2;&lt;/div&gt;&lt;div&gt;ICC and variance partitioning&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;align=left;spacingLeft=10;" vertex="1" parent="swimlane-diagnostics">
+          <mxGeometry x="30" y="675" width="260" height="95" as="geometry" />
+        </mxCell>
+
+        <!-- Anticipation Mechanism -->
+        <mxCell id="box-anticipation" value="&lt;b&gt;Anticipation Mechanism&lt;/b&gt;&lt;div&gt;Product-group-specific leads/lags&lt;/div&gt;&lt;div&gt;Hedonic vs utilitarian pre-trends&lt;/div&gt;&lt;div&gt;Wald test on interaction terms&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e2e2e2;strokeColor=#666666;fontSize=12;align=left;spacingLeft=10;" vertex="1" parent="swimlane-diagnostics">
+          <mxGeometry x="30" y="795" width="260" height="75" as="geometry" />
+        </mxCell>
+
+        <!-- ============================================================ -->
+        <!-- SWIMLANE 4: CAUSAL ESTIMATION                                -->
+        <!-- ============================================================ -->
+        <mxCell id="swimlane-estimation" value="" style="swimlane;horizontal=0;startSize=40;fillColor=#f5f5f5;strokeColor=#666666;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="60" width="320" height="1040" as="geometry" />
+        </mxCell>
+
+        <!-- Demand PPML -->
+        <mxCell id="box-ppml" value="&lt;b&gt;Demand: PPML with Fixed Effects&lt;/b&gt;&lt;div&gt;fixest::fepois, log-pop offset&lt;/div&gt;&lt;div&gt;FE: city + date (two-way clustered SE)&lt;/div&gt;&lt;div&gt;Main: heavy20, IWS bins, HDS bins, temp&lt;/div&gt;&lt;div&gt;Mechanism: region, product-type splits&lt;/div&gt;&lt;div&gt;Adaptation: historical exposure interact&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;align=left;spacingLeft=10;" vertex="1" parent="swimlane-estimation">
+          <mxGeometry x="30" y="70" width="260" height="115" as="geometry" />
+        </mxCell>
+
+        <!-- H1 Estimation -->
+        <mxCell id="box-h1" value="&lt;b&gt;H1: Average Weather Effect&lt;/b&gt;&lt;div&gt;Semi-elasticity: exp(&amp;beta;) - 1&lt;/div&gt;&lt;div&gt;Extensive margin: FE-LPM on I(orders&amp;gt;0)&lt;/div&gt;&lt;div&gt;Intensive margin: orders &amp;gt; 0 subsample&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;align=left;spacingLeft=10;" vertex="1" parent="swimlane-estimation">
+          <mxGeometry x="30" y="210" width="260" height="85" as="geometry" />
+        </mxCell>
+
+        <!-- H2 Estimation -->
+        <mxCell id="box-h2" value="&lt;b&gt;H2: Logistics Mechanism&lt;/b&gt;&lt;div&gt;Delivery M6: + weather variables&lt;/div&gt;&lt;div&gt;Delivery M7: weather &amp;times; regime&lt;/div&gt;&lt;div&gt;Outcome: log(lead_time)&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;align=left;spacingLeft=10;" vertex="1" parent="swimlane-estimation">
+          <mxGeometry x="30" y="320" width="260" height="75" as="geometry" />
+        </mxCell>
+
+        <!-- H3 Estimation -->
+        <mxCell id="box-h3" value="&lt;b&gt;H3: Product-Type Heterogeneity&lt;/b&gt;&lt;div&gt;Type-day PPML: weather &amp;times; hedonic&lt;/div&gt;&lt;div&gt;Crossover: city &amp;times; date &amp;times; category FE&lt;/div&gt;&lt;div&gt;Region &amp;times; macro-category interaction&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;align=left;spacingLeft=10;" vertex="1" parent="swimlane-estimation">
+          <mxGeometry x="30" y="420" width="260" height="85" as="geometry" />
+        </mxCell>
+
+        <!-- H4 Estimation -->
+        <mxCell id="box-h4" value="&lt;b&gt;H4: Long-Run Adaptation&lt;/b&gt;&lt;div&gt;heavy20 &amp;times; z_mean_annual_precip&lt;/div&gt;&lt;div&gt;(2007-2016 historical exposure, SD-scaled)&lt;/div&gt;&lt;div&gt;Tercile-split robustness check&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;align=left;spacingLeft=10;" vertex="1" parent="swimlane-estimation">
+          <mxGeometry x="30" y="530" width="260" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- Delivery Mixed-Effects -->
+        <mxCell id="box-delivery-me" value="&lt;b&gt;Delivery: Mixed-Effects Ladder&lt;/b&gt;&lt;div&gt;M0: random intercepts (seller, state)&lt;/div&gt;&lt;div&gt;M1-M3: routing, shipment, time controls&lt;/div&gt;&lt;div&gt;M4-M5: shipment regime main + interact&lt;/div&gt;&lt;div&gt;M7X: cross-level random effect&lt;/div&gt;&lt;div&gt;REML for variance, ML for comparison&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;align=left;spacingLeft=10;" vertex="1" parent="swimlane-estimation">
+          <mxGeometry x="30" y="635" width="260" height="110" as="geometry" />
+        </mxCell>
+
+        <!-- FE-OLS Benchmark -->
+        <mxCell id="box-feols" value="&lt;b&gt;FE-OLS Benchmark (Delivery)&lt;/b&gt;&lt;div&gt;fixest::feols with seller + state FE&lt;/div&gt;&lt;div&gt;Two-way clustered SE&lt;/div&gt;&lt;div&gt;Triangulation: RE vs FE-OLS&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e2e2e2;strokeColor=#666666;fontSize=12;align=left;spacingLeft=10;" vertex="1" parent="swimlane-estimation">
+          <mxGeometry x="30" y="770" width="260" height="70" as="geometry" />
+        </mxCell>
+
+        <!-- ============================================================ -->
+        <!-- SWIMLANE 5: ROBUSTNESS & SENSITIVITY                         -->
+        <!-- ============================================================ -->
+        <mxCell id="swimlane-robustness" value="" style="swimlane;horizontal=0;startSize=40;fillColor=#f5f5f5;strokeColor=#666666;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1320" y="60" width="320" height="1040" as="geometry" />
+        </mxCell>
+
+        <!-- Weather Coding -->
+        <mxCell id="box-weather-coding" value="&lt;b&gt;Weather-Coding Stability&lt;/b&gt;&lt;div&gt;Threshold variants (15/20/25mm)&lt;/div&gt;&lt;div&gt;Bin width sensitivity (IWS/HDS)&lt;/div&gt;&lt;div&gt;Hot-dry spell definition check&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;align=left;spacingLeft=10;" vertex="1" parent="swimlane-robustness">
+          <mxGeometry x="30" y="70" width="260" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- Sample Robustness -->
+        <mxCell id="box-sample" value="&lt;b&gt;Sample Robustness&lt;/b&gt;&lt;div&gt;Drop extreme-rain city-days (CIPE)&lt;/div&gt;&lt;div&gt;Complete-case vs imputed (delivery)&lt;/div&gt;&lt;div&gt;Adjacent-year placebo (2018)&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;align=left;spacingLeft=10;" vertex="1" parent="swimlane-robustness">
+          <mxGeometry x="30" y="175" width="260" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- FE Structure -->
+        <mxCell id="box-fe" value="&lt;b&gt;FE-Structure Sensitivity&lt;/b&gt;&lt;div&gt;City+date vs city+month FE&lt;/div&gt;&lt;div&gt;City FE only (no date FE)&lt;/div&gt;&lt;div&gt;Categorical FE granularity&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;align=left;spacingLeft=10;" vertex="1" parent="swimlane-robustness">
+          <mxGeometry x="30" y="280" width="260" height="75" as="geometry" />
+        </mxCell>
+
+        <!-- Scale Sensitivity -->
+        <mxCell id="box-scale" value="&lt;b&gt;Scale Sensitivity (Chen-Roth)&lt;/b&gt;&lt;div&gt;log(1+Y) vs log(1+100&amp;times;Y) FE&lt;/div&gt;&lt;div&gt;Compare to PPML baseline&lt;/div&gt;&lt;div&gt;Flag fragile coefficients&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;align=left;spacingLeft=10;" vertex="1" parent="swimlane-robustness">
+          <mxGeometry x="30" y="380" width="260" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- Bootstrap vs Wald -->
+        <mxCell id="box-bootstrap" value="&lt;b&gt;Inference Robustness&lt;/b&gt;&lt;div&gt;Bootstrap SE vs Wald SE&lt;/div&gt;&lt;div&gt;Cluster-robust variance (city+date)&lt;/div&gt;&lt;div&gt;Anomaly-robust estimation&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;align=left;spacingLeft=10;" vertex="1" parent="swimlane-robustness">
+          <mxGeometry x="30" y="485" width="260" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- Model Structure -->
+        <mxCell id="box-model-struct" value="&lt;b&gt;Model Structure Checks&lt;/b&gt;&lt;div&gt;Seller random slope (AMS)&lt;/div&gt;&lt;div&gt;RE vs FE-OLS triangulation&lt;/div&gt;&lt;div&gt;Directional consistency&lt;/div&gt;&lt;div&gt;Uncertainty anchor&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e2e2e2;strokeColor=#666666;fontSize=12;align=left;spacingLeft=10;" vertex="1" parent="swimlane-robustness">
+          <mxGeometry x="30" y="590" width="260" height="90" as="geometry" />
+        </mxCell>
+
+        <!-- CI Model Map -->
+        <mxCell id="box-ci-map" value="&lt;b&gt;Causal Inference Model Map&lt;/b&gt;&lt;div&gt;Metadata table of all estimations&lt;/div&gt;&lt;div&gt;Model-to-hypothesis mapping&lt;/div&gt;&lt;div&gt;Section cross-reference guide&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;align=left;spacingLeft=10;" vertex="1" parent="swimlane-robustness">
+          <mxGeometry x="30" y="705" width="260" height="75" as="geometry" />
+        </mxCell>
+
+        <!-- ============================================================ -->
+        <!-- CONNECTORS (edges between boxes across swimlanes)            -->
+        <!-- ============================================================ -->
+
+        <!-- Design lane connectors -->
+        <mxCell id="edge-design-1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;strokeColor=#666666;" edge="1" parent="1" source="box-research-problem" target="box-rq">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-design-2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;strokeColor=#666666;" edge="1" parent="1" source="box-rq" target="box-hypotheses">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-design-3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;strokeColor=#666666;" edge="1" parent="1" source="box-hypotheses" target="box-dag">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-design-4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;strokeColor=#666666;" edge="1" parent="1" source="box-dag" target="box-estimands">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-design-5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;strokeColor=#666666;" edge="1" parent="1" source="box-estimands" target="box-id-assumptions">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Data lane connectors -->
+        <mxCell id="edge-data-1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;strokeColor=#666666;" edge="1" parent="1" source="box-sources" target="box-cleaning">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-data-2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;strokeColor=#666666;" edge="1" parent="1" source="box-cleaning" target="box-weather">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-data-3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;strokeColor=#666666;" edge="1" parent="1" source="box-weather" target="box-product">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-data-4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;strokeColor=#666666;" edge="1" parent="1" source="box-product" target="box-delivery-data">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-data-5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;strokeColor=#666666;" edge="1" parent="1" source="box-delivery-data" target="box-panel">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Diagnostics lane connectors -->
+        <mxCell id="edge-diag-1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;strokeColor=#666666;" edge="1" parent="1" source="box-preqa" target="box-placebo">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-diag-2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;strokeColor=#666666;" edge="1" parent="1" source="box-placebo" target="box-eventtime">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-diag-3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;strokeColor=#666666;" edge="1" parent="1" source="box-eventtime" target="box-honestdid">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-diag-4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;strokeColor=#666666;" edge="1" parent="1" source="box-honestdid" target="box-aci">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-diag-5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;strokeColor=#666666;" edge="1" parent="1" source="box-aci" target="box-variance">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-diag-6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;strokeColor=#666666;" edge="1" parent="1" source="box-variance" target="box-anticipation">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Estimation lane connectors -->
+        <mxCell id="edge-est-1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;strokeColor=#666666;" edge="1" parent="1" source="box-ppml" target="box-h1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-est-2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;strokeColor=#666666;" edge="1" parent="1" source="box-h1" target="box-h2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-est-3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;strokeColor=#666666;" edge="1" parent="1" source="box-h2" target="box-h3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-est-4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;strokeColor=#666666;" edge="1" parent="1" source="box-h3" target="box-h4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-est-5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;strokeColor=#666666;" edge="1" parent="1" source="box-h4" target="box-delivery-me">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-est-6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;strokeColor=#666666;" edge="1" parent="1" source="box-delivery-me" target="box-feols">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Robustness lane connectors -->
+        <mxCell id="edge-rob-1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;strokeColor=#666666;" edge="1" parent="1" source="box-weather-coding" target="box-sample">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-rob-2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;strokeColor=#666666;" edge="1" parent="1" source="box-sample" target="box-fe">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-rob-3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;strokeColor=#666666;" edge="1" parent="1" source="box-fe" target="box-scale">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-rob-4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;strokeColor=#666666;" edge="1" parent="1" source="box-scale" target="box-bootstrap">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-rob-5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;strokeColor=#666666;" edge="1" parent="1" source="box-bootstrap" target="box-model-struct">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-rob-6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;strokeColor=#666666;" edge="1" parent="1" source="box-model-struct" target="box-ci-map">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- CROSS-LANE CONNECTORS -->
+        <!-- Design -> Data -->
+        <mxCell id="cross-design-data" value="informs" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=11;startSize=8;endSize=8;strokeColor=#999999;dashed=1;dashPattern=5 3;" edge="1" parent="1" source="box-id-assumptions" target="box-sources">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Data -> Diagnostics -->
+        <mxCell id="cross-data-diag" value="feeds" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=11;startSize=8;endSize=8;strokeColor=#999999;dashed=1;dashPattern=5 3;" edge="1" parent="1" source="box-panel" target="box-preqa">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Diagnostics -> Estimation -->
+        <mxCell id="cross-diag-est" value="validates" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=11;startSize=8;endSize=8;strokeColor=#999999;dashed=1;dashPattern=5 3;" edge="1" parent="1" source="box-anticipation" target="box-ppml">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Estimation -> Robustness -->
+        <mxCell id="cross-est-rob" value="stress-test" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=11;startSize=8;endSize=8;strokeColor=#999999;dashed=1;dashPattern=5 3;" edge="1" parent="1" source="box-feols" target="box-weather-coding">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- SWIMLANE HEADERS -->
+        <mxCell id="header-design" value="1. RESEARCH DESIGN&amp;#xa;(Sec. 1.1-1.7)" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=14;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="320" height="30" as="geometry" />
+        </mxCell>
+
+        <mxCell id="header-data" value="2. DATA CONSTRUCTION&amp;#xa;(Sec. 2-3)" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=14;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="360" y="18" width="320" height="30" as="geometry" />
+        </mxCell>
+
+        <mxCell id="header-diagnostics" value="3. IDENTIFICATION DIAGNOSTICS&amp;#xa;(Sec. 4.1, 5.1-5.2)" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=14;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="680" y="18" width="320" height="30" as="geometry" />
+        </mxCell>
+
+        <mxCell id="header-estimation" value="4. CAUSAL ESTIMATION&amp;#xa;(Sec. 4.2-4.6, 5.2-5.6)" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=14;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="1000" y="18" width="320" height="30" as="geometry" />
+        </mxCell>
+
+        <mxCell id="header-robustness" value="5. ROBUSTNESS &amp;amp; SENSITIVITY&amp;#xa;(Sec. 6)" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=14;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="1320" y="18" width="320" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- OUTPUT SECTION -->
+        <mxCell id="swimlane-output" value="" style="swimlane;horizontal=0;startSize=40;fillColor=#e8f5e9;strokeColor=#4caf50;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1100" width="1600" height="120" as="geometry" />
+        </mxCell>
+
+        <mxCell id="box-output-synthesis" value="&lt;b&gt;SYNTHESIS &amp;amp; IMPLICATIONS (Sec. 7)&lt;/b&gt;&lt;div&gt;&amp;bull; H1: Partially supported (2017-local); placebo 2018 fails to replicate&lt;/div&gt;&lt;div&gt;&amp;bull; H2: Logistics frictions transmit weather shocks to delivery delays&lt;/div&gt;&lt;div&gt;&amp;bull; H3: Suggestive heterogeneity; interaction precision varies&lt;/div&gt;&lt;div&gt;&amp;bull; H4: Adaptation evident in historically exposed cities&lt;/div&gt;&lt;div&gt;&amp;bull; Policy: shipment-regime-specific interventions, infrastructure investment prioritisation&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c8e6c9;strokeColor=#4caf50;fontSize=13;align=left;spacingLeft=15;" vertex="1" parent="swimlane-output">
+          <mxGeometry x="30" y="15" width="1540" height="90" as="geometry" />
+        </mxCell>
+
+        <!-- Cross-lane connector to output -->
+        <mxCell id="cross-rob-output" value="converges to" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=11;startSize=8;endSize=8;strokeColor=#4caf50;strokeWidth=2;" edge="1" parent="1" source="box-ci-map" target="box-output-synthesis">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

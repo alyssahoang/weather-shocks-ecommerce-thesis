@@ -1,0 +1,13 @@
+file_name,lane,family_coverage,scope,sample_window
+demand_export_bundle_long.csv,demand,continuous/rainbin/heavy_dummy/iws_bin,pooled/region/macro_category/adaptation,2017
+demand_export_bundle_metadata.csv,demand,continuous/rainbin/heavy_dummy/iws_bin,model metadata,2017
+demand_robustness_bundle.csv,demand,A/B/C/D robustness,panelized robustness,2017
+delivery_export_bundle_long.csv,delivery,continuous/rainbin/heavy_dummy/iws_bin,pooled/pooled_interaction/region/precluster_implied + FE benchmark,2017 canonical
+delivery_export_bundle_metadata.csv,delivery,continuous/rainbin/heavy_dummy/iws_bin,model metadata,2017 canonical
+delivery_robustness_bundle.csv,delivery,A/B/C/D robustness,panelized robustness,2017 canonical
+crosslane_evidence_index.csv,cross-lane,index,all exported bundles,2017
+s66_contract_checks.csv,cross-lane,contract checks,demand+delivery,2017
+s66_bundle_qc.csv,cross-lane,schema + key checks,demand+delivery,2017
+s66_demand_scope_coverage.csv,cross-lane,demand family x scope coverage,demand,2017
+s66_delivery_scope_coverage.csv,cross-lane,delivery family x scope coverage,delivery,2017 canonical
+s66_robustness_panel_coverage.csv,cross-lane,robustness panel row coverage,demand+delivery,2017

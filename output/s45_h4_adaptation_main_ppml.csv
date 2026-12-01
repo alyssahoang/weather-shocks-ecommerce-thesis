@@ -1,0 +1,8 @@
+term,value
+heavy20 (z_mean_annual_precip = 0),-0.0876** (0.0321)
+heavy20 x z_mean_annual_precip,0.0337 (0.0259)
+Implied heavy20 effect at -1 SD rainfall,-0.1213 (-11.42%)
+Implied heavy20 effect at +1 SD rainfall,-0.0539 (-5.25%)
+n_obs,"43,681"
+n_cities,121
+pseudo_r2,0.526

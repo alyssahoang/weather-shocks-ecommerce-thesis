@@ -1,0 +1,7 @@
+metric,value,status
+M6 heavy20 beta (main sample),-0.0270 (-2.66%),Estimated
+"M6 heavy20 beta (+historical-anomaly block, matched sample)",-0.0642 (-6.22%),Estimated
+Delta heavy20 beta (bridge - main),-0.0372,Estimated
+prcp_anom_z beta in bridge model,0.0131 (1.32%),Estimated
+prcp_anom_z x hist_wetday_share_z beta in bridge model,-0.0043 (-0.43%),Estimated
+Bridge sample size,"26,592",Estimated

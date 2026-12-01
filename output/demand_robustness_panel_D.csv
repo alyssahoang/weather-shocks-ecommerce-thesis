@@ -1,0 +1,6 @@
+lane,panel,family,scope,subgroup,specification,term,beta,se,p_value,p_adj_bh,approx_pct,n_obs,support_flag,notes
+demand,D_falsification,heavy_dummy,pooled,all,Permuted within city,Permuted within city,-0.0098,NA,0.781,NA,-0.97,NA,ok,Placebo
+demand,D_falsification,heavy_dummy,pooled,all,Reassigned within month,Reassigned within month,0.022,NA,0.561,NA,2.22,NA,ok,Placebo
+demand,D_falsification,heavy_dummy,pooled,all,Lead-only placebo (t+5),Lead-only placebo (t+5),0.0706,NA,0.0483,NA,7.32,NA,ok,Placebo
+demand,D_falsification,heavy_dummy,pooled,all,Own-city heavy20,Own-city heavy20,-0.1091,0.0506,0.031,NA,-10.33,43681,ok,Neighbor spillover placebo
+demand,D_falsification,heavy_dummy,pooled,all,Nearest-neighbor heavy20,Nearest-neighbor heavy20,0.0367,0.0467,0.432,NA,3.74,43681,ok,Neighbor spillover placebo

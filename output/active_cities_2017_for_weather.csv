@@ -1,0 +1,122 @@
+cd_geocod,city_key,state,macro_region
+ananindeua|PA,ananindeua|PA,PA,North
+aparecida de goiania|GO,aparecida de goiania|GO,GO,Center-West
+aracaju|SE,aracaju|SE,SE,Northeast
+araraquara|SP,araraquara|SP,SP,Southeast
+aruja|SP,aruja|SP,SP,Southeast
+atibaia|SP,atibaia|SP,SP,Southeast
+barra mansa|RJ,barra mansa|RJ,RJ,Southeast
+bauru|SP,bauru|SP,SP,Southeast
+belem|PA,belem|PA,PA,North
+belo horizonte|MG,belo horizonte|MG,MG,Southeast
+blumenau|SC,blumenau|SC,SC,South
+brasilia|DF,brasilia|DF,DF,Center-West
+cachoeiro de itapemirim|ES,cachoeiro de itapemirim|ES,ES,Southeast
+caieiras|SP,caieiras|SP,SP,Southeast
+campinas|SP,campinas|SP,SP,Southeast
+campo grande|MS,campo grande|MS,MS,Center-West
+campos dos goytacazes|RJ,campos dos goytacazes|RJ,RJ,Southeast
+canoas|RS,canoas|RS,RS,South
+caraguatatuba|SP,caraguatatuba|SP,SP,Southeast
+cascavel|PR,cascavel|PR,PR,South
+caxias do sul|RS,caxias do sul|RS,RS,South
+contagem|MG,contagem|MG,MG,Southeast
+cotia|SP,cotia|SP,SP,Southeast
+cuiaba|MT,cuiaba|MT,MT,Center-West
+curitiba|PR,curitiba|PR,PR,South
+divinopolis|MG,divinopolis|MG,MG,Southeast
+duque de caxias|RJ,duque de caxias|RJ,RJ,Southeast
+feira de santana|BA,feira de santana|BA,BA,Northeast
+florianopolis|SC,florianopolis|SC,SC,South
+fortaleza|CE,fortaleza|CE,CE,Northeast
+franca|SP,franca|SP,SP,Southeast
+francisco morato|SP,francisco morato|SP,SP,Southeast
+goiania|GO,goiania|GO,GO,Center-West
+governador valadares|MG,governador valadares|MG,MG,Southeast
+gravatai|RS,gravatai|RS,RS,South
+guaruja|SP,guaruja|SP,SP,Southeast
+guarulhos|SP,guarulhos|SP,SP,Southeast
+indaiatuba|SP,indaiatuba|SP,SP,Southeast
+itaborai|RJ,itaborai|RJ,RJ,Southeast
+itajai|SC,itajai|SC,SC,South
+itajuba|MG,itajuba|MG,MG,Southeast
+itapevi|SP,itapevi|SP,SP,Southeast
+itaquaquecetuba|SP,itaquaquecetuba|SP,SP,Southeast
+itu|SP,itu|SP,SP,Southeast
+jacarei|SP,jacarei|SP,SP,Southeast
+jaragua do sul|SC,jaragua do sul|SC,SC,South
+joao pessoa|PB,joao pessoa|PB,PB,Northeast
+joinville|SC,joinville|SC,SC,South
+juiz de fora|MG,juiz de fora|MG,MG,Southeast
+jundiai|SP,jundiai|SP,SP,Southeast
+lauro de freitas|BA,lauro de freitas|BA,BA,Northeast
+londrina|PR,londrina|PR,PR,South
+lorena|SP,lorena|SP,SP,Southeast
+mage|RJ,mage|RJ,RJ,Southeast
+manhuacu|MG,manhuacu|MG,MG,Southeast
+marica|RJ,marica|RJ,RJ,Southeast
+marilia|SP,marilia|SP,SP,Southeast
+maringa|PR,maringa|PR,PR,South
+maua|SP,maua|SP,SP,Southeast
+mogi das cruzes|SP,mogi das cruzes|SP,SP,Southeast
+montes claros|MG,montes claros|MG,MG,Southeast
+natal|RN,natal|RN,RN,Northeast
+nilopolis|RJ,nilopolis|RJ,RJ,Southeast
+niteroi|RJ,niteroi|RJ,RJ,Southeast
+nova friburgo|RJ,nova friburgo|RJ,RJ,Southeast
+nova iguacu|RJ,nova iguacu|RJ,RJ,Southeast
+olinda|PE,olinda|PE,PE,Northeast
+osasco|SP,osasco|SP,SP,Southeast
+pelotas|RS,pelotas|RS,RS,South
+petropolis|RJ,petropolis|RJ,RJ,Southeast
+piracicaba|SP,piracicaba|SP,SP,Southeast
+pocos de caldas|MG,pocos de caldas|MG,MG,Southeast
+ponta grossa|PR,ponta grossa|PR,PR,South
+porto alegre|RS,porto alegre|RS,RS,South
+porto velho|RO,porto velho|RO,RO,North
+praia grande|SP,praia grande|SP,SP,Southeast
+presidente prudente|SP,presidente prudente|SP,SP,Southeast
+recife|PE,recife|PE,PE,Northeast
+resende|RJ,resende|RJ,RJ,Southeast
+ribeirao das neves|MG,ribeirao das neves|MG,MG,Southeast
+ribeirao pires|SP,ribeirao pires|SP,SP,Southeast
+ribeirao preto|SP,ribeirao preto|SP,SP,Southeast
+rio branco|AC,rio branco|AC,AC,North
+rio claro|SP,rio claro|SP,SP,Southeast
+rio das ostras|RJ,rio das ostras|RJ,RJ,Southeast
+rio de janeiro|RJ,rio de janeiro|RJ,RJ,Southeast
+salto|SP,salto|SP,SP,Southeast
+salvador|BA,salvador|BA,BA,Northeast
+santa luzia|MG,santa luzia|MG,MG,Southeast
+santa maria|RS,santa maria|RS,RS,South
+santana de parnaiba|SP,santana de parnaiba|SP,SP,Southeast
+santo andre|SP,santo andre|SP,SP,Southeast
+santos|SP,santos|SP,SP,Southeast
+sao bernardo do campo|SP,sao bernardo do campo|SP,SP,Southeast
+sao caetano do sul|SP,sao caetano do sul|SP,SP,Southeast
+sao carlos|SP,sao carlos|SP,SP,Southeast
+sao goncalo|RJ,sao goncalo|RJ,RJ,Southeast
+sao joao de meriti|RJ,sao joao de meriti|RJ,RJ,Southeast
+sao joao del rei|MG,sao joao del rei|MG,MG,Southeast
+sao jose do rio preto|SP,sao jose do rio preto|SP,SP,Southeast
+sao jose dos campos|SP,sao jose dos campos|SP,SP,Southeast
+sao jose|SC,sao jose|SC,SC,South
+sao leopoldo|RS,sao leopoldo|RS,RS,South
+sao luis|MA,sao luis|MA,MA,Northeast
+sao paulo|SP,sao paulo|SP,SP,Southeast
+serra|ES,serra|ES,ES,Southeast
+sete lagoas|MG,sete lagoas|MG,MG,Southeast
+sorocaba|SP,sorocaba|SP,SP,Southeast
+sumare|SP,sumare|SP,SP,Southeast
+taboao da serra|SP,taboao da serra|SP,SP,Southeast
+taubate|SP,taubate|SP,SP,Southeast
+teofilo otoni|MG,teofilo otoni|MG,MG,Southeast
+teresina|PI,teresina|PI,PI,Northeast
+teresopolis|RJ,teresopolis|RJ,RJ,Southeast
+uberaba|MG,uberaba|MG,MG,Southeast
+uberlandia|MG,uberlandia|MG,MG,Southeast
+varzea paulista|SP,varzea paulista|SP,SP,Southeast
+vila velha|ES,vila velha|ES,ES,Southeast
+vinhedo|SP,vinhedo|SP,SP,Southeast
+vitoria|ES,vitoria|ES,ES,Southeast
+volta redonda|RJ,volta redonda|RJ,RJ,Southeast

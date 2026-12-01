@@ -1,0 +1,5 @@
+panel,specification,term,beta,se,p_value,approx_pct,n_obs
+C_alt_FE,PPML city+date FE (main),heavy20,-0.0865,0.0354,0.0145,-8.286,43681
+C_alt_FE,PPML city+month FE,heavy20,-0.0663,0.0568,0.244,-6.411,44165
+C_alt_FE,PPML city FE only,heavy20,-0.1225,0.0877,0.162,-11.533,44165
+C_alt_FE,"PPML city+date FE, holidays dropped",heavy20,-0.0808,0.0348,0.0203,-7.762,42713

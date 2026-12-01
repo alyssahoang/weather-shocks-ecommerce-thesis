@@ -1,0 +1,4 @@
+design,beta,p_value,pct_effect
+Permuted within city,-0.0098,0.781,-0.97
+Reassigned within month,0.022,0.561,2.22
+Lead-only placebo (t+5),0.0706,0.0483,7.32

@@ -1,0 +1,74 @@
+product_category_name,english_label,macro_category,ishedonic
+agro_industria_e_comercio,Agro Industry And Commerce,Automotive_Industrial,0
+alimentos,Food,Groceries_Beverages,0
+alimentos_bebidas,Food Drink,Groceries_Beverages,0
+artes,Art,Arts_Crafts_Hobby,1
+artes_e_artesanato,Arts And Craftmanship,Arts_Crafts_Hobby,1
+artigos_de_festas,Party Supplies,Party_Gifts_Novelty,1
+artigos_de_natal,Christmas Supplies,Party_Gifts_Novelty,1
+audio,Audio,Audio_Video_Media,1
+automotivo,Auto,Automotive_Industrial,0
+bebes,Baby,Games_Toys_Kids,0
+bebidas,Drinks,Groceries_Beverages,0
+beleza_saude,Health Beauty,Beauty_Health,1
+brinquedos,Toys,Games_Toys_Kids,1
+cama_mesa_banho,Bed Bath Table,Home_Comfort_Decor,0
+casa_conforto,Home Comfort,Home_Comfort_Decor,0
+casa_conforto_2,Home Comfort 2,Home_Comfort_Decor,0
+casa_construcao,Home Construction,Construction_Tools,0
+cds_dvds_musicais,Cds Dvds Musicals,Audio_Video_Media,1
+cine_foto,Cine Photo,Audio_Video_Media,1
+climatizacao,Air Conditioning,Electronics_Appliances_IT,0
+consoles_games,Consoles Games,Games_Toys_Kids,1
+construcao_ferramentas_construcao,Construction Tools Construction,Construction_Tools,0
+construcao_ferramentas_ferramentas,Construction Tools Tools,Construction_Tools,0
+construcao_ferramentas_iluminacao,Construction Tools Lights,Construction_Tools,0
+construcao_ferramentas_jardim,Construction Tools Garden,Construction_Tools,0
+construcao_ferramentas_seguranca,Construction Tools Safety,Construction_Tools,0
+cool_stuff,Cool Stuff,Party_Gifts_Novelty,1
+dvds_blu_ray,Dvds Blu Ray,Audio_Video_Media,1
+eletrodomesticos,Home Appliances,Electronics_Appliances_IT,0
+eletrodomesticos_2,Home Appliances 2,Electronics_Appliances_IT,0
+eletronicos,Electronics,Electronics_Appliances_IT,0
+eletroportateis,Small Appliances,Electronics_Appliances_IT,0
+esporte_lazer,Sports Leisure,Sports_Leisure,1
+fashion_bolsas_e_acessorios,Fashion Bags Accessories,Fashion_Accessories,1
+fashion_calcados,Fashion Shoes,Fashion_Accessories,1
+fashion_esporte,Fashion Sport,Fashion_Accessories,1
+fashion_roupa_feminina,Fashion Female Clothing,Fashion_Accessories,1
+fashion_roupa_infanto_juvenil,Fashion Childrens Clothes,Fashion_Accessories,1
+fashion_roupa_masculina,Fashion Male Clothing,Fashion_Accessories,1
+fashion_underwear_e_moda_praia,Fashion Underwear Beach,Fashion_Accessories,1
+ferramentas_jardim,Garden Tools,Construction_Tools,0
+flores,Flowers,Home_Comfort_Decor,0
+fraldas_higiene,Diapers And Hygiene,Beauty_Health,0
+industria_comercio_e_negocios,Industry Commerce And Business,Automotive_Industrial,0
+informatica_acessorios,Computers Accessories,Electronics_Appliances_IT,0
+instrumentos_musicais,Musical Instruments,Audio_Video_Media,1
+la_cuisine,La Cuisine,Kitchen_Household_Utilities,0
+livros_importados,Books Imported,Books_Education,0
+livros_interesse_geral,Books General Interest,Books_Education,0
+livros_tecnicos,Books Technical,Books_Education,0
+malas_acessorios,Luggage Accessories,Fashion_Accessories,1
+market_place,Market Place,Services_Marketplace,0
+moveis_colchao_e_estofado,Furniture Mattress And Upholstery,Furniture,0
+moveis_cozinha_area_de_servico_jantar_e_jardim,Kitchen Dining Laundry Garden Furniture,Furniture,0
+moveis_decoracao,Furniture Decor,Furniture,0
+moveis_escritorio,Office Furniture,Furniture,0
+moveis_quarto,Furniture Bedroom,Furniture,0
+moveis_sala,Furniture Living Room,Furniture,0
+musica,Music,Audio_Video_Media,1
+papelaria,Stationery,Office_Stationery_Safety,0
+pc_gamer,Pc Gamer,Electronics_Appliances_IT,0
+pcs,Computers,Electronics_Appliances_IT,0
+perfumaria,Perfumery,Beauty_Health,1
+pet_shop,Pet Shop,Pet_Products,0
+portateis_casa_forno_e_cafe,Small Appliances Home Oven And Coffee,Kitchen_Household_Utilities,0
+portateis_cozinha_e_preparadores_de_alimentos,Portable Kitchen Food Preparers,Kitchen_Household_Utilities,0
+relogios_presentes,Watches Gifts,Party_Gifts_Novelty,1
+seguros_e_servicos,Security And Services,Services_Marketplace,0
+sinalizacao_e_seguranca,Signaling And Security,Office_Stationery_Safety,0
+tablets_impressao_imagem,Tablets Printing Image,Electronics_Appliances_IT,0
+telefonia,Telephony,Telephony_Communication,0
+telefonia_fixa,Fixed Telephony,Telephony_Communication,0
+utilidades_domesticas,Housewares,Kitchen_Household_Utilities,0

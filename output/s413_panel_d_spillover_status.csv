@@ -1,0 +1,3 @@
+check,condition,result,verdict
+Own-city heavy20 survives with neighbor term,beta_own < 0 and p_own < 0.05,"beta=-0.1091, p=0.031",PASS
+Neighbor placebo near zero,p_neighbor >= 0.10,"beta=0.0367, p=0.432",PASS

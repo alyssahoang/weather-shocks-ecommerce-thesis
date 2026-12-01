@@ -1,0 +1,4 @@
+metric,value
+Breakdown (grid): first Mbar where CI includes zero,0.25
+Breakdown (interpolated around crossing),0.132
+CI at Mbar=0.25 excludes zero,No

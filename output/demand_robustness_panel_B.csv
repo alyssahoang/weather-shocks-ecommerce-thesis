@@ -1,0 +1,4 @@
+lane,panel,family,scope,subgroup,specification,term,beta,se,p_value,p_adj_bh,approx_pct,n_obs,support_flag,notes
+demand,B_sample_restrictions,heavy_dummy,pooled,all,"Main PPML (city+date FE, rain-first)",heavy20,-0.08649951013017261,0.03539969361260225,0.01454516103999442,NA,-8.286400193815135,43681,ok,Main/no-holiday/drop-extreme
+demand,B_sample_restrictions,heavy_dummy,pooled,all,No-holiday PPML (city+date FE),heavy20,-0.08079514124337696,0.03480404614024326,0.020263672126215018,NA,-7.7617369750173415,42713,ok,Main/no-holiday/drop-extreme
+demand,B_sample_restrictions,heavy_dummy,pooled,all,Drop top-1% rain days,heavy20,-0.09455467067775272,0.042233277128784684,0.025164601730177136,NA,-9.022200491320065,43243,ok,Main/no-holiday/drop-extreme

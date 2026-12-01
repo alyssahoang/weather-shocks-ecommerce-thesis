@@ -1,0 +1,6 @@
+specification,heavy20_beta,note
+PPML main (city+date FE),-0.0865,Unit-invariant under multiplicative rescaling of Y.
+log(1+orders) FE,-0.0214,Scale-dependent log-like transform.
+log(1+100*orders) FE,-0.0894,Scale-dependent log-like transform after multiplying Y by 100.
+Delta log-like beta (scaled - original),-0.0679,Relative change = 317.2%
+Predicted delta: log(100) * extensive-margin beta,-0.0752,Chen-Roth first-order diagnostic benchmark.

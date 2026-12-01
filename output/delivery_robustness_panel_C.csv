@@ -1,0 +1,7 @@
+lane,panel,family,scope,subgroup,specification,term,beta,se,p_value,p_adj_bh,approx_pct,n_obs,support_flag,notes
+delivery,C_estimator_robustness,heavy_dummy,pooled,M7,Bootstrap vs Wald,heavy20,-0.0495665040112478,0.04207647012634586,NA,NA,-4.835813196953287,NA,ok,Percentile bootstrap diagnostic
+delivery,C_estimator_robustness,iws_bin,pooled,M7,Bootstrap vs Wald,iws3_25_bin>=8,-0.21580319614706742,0.08653061332768873,NA,NA,-19.410611070987237,NA,ok,Percentile bootstrap diagnostic
+delivery,C_estimator_robustness,continuous,pooled,M7,Bootstrap vs Wald,temp_c,0.02627582867275333,0.00899720813469622,NA,NA,2.662408178139919,NA,ok,Percentile bootstrap diagnostic
+delivery,C_estimator_robustness,continuous,pooled,M7,Bootstrap vs Wald,temp_sq,-6.535830996275393e-4,2.218714283796832e-4,NA,NA,-0.06533695607178203,NA,ok,Percentile bootstrap diagnostic
+delivery,C_estimator_robustness,heavy_dummy,pooled,M7,Bootstrap vs Wald,heavy20:precluster2,0.0731708296901198,0.05800692891862243,NA,NA,7.591431932627635,NA,ok,Percentile bootstrap diagnostic
+delivery,C_estimator_robustness,iws_bin,pooled,M7,Bootstrap vs Wald,iws3_25_bin>=8:precluster2,0.13289897804312303,0.1107913966802137,NA,NA,14.213461182920328,NA,ok,Percentile bootstrap diagnostic

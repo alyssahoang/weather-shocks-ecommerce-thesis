@@ -1,0 +1,17 @@
+family,scope,n_rows
+continuous,pooled,4
+continuous,pooled_interaction,4
+continuous,precluster_implied,5
+continuous,region,5
+heavy_dummy,pooled,4
+heavy_dummy,pooled_interaction,20
+heavy_dummy,precluster_implied,5
+heavy_dummy,region,5
+iws_bin,pooled,16
+iws_bin,pooled_interaction,20
+iws_bin,precluster_implied,5
+iws_bin,region,20
+rainbin,pooled,12
+rainbin,pooled_interaction,16
+rainbin,precluster_implied,5
+rainbin,region,15

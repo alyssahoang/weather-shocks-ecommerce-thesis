@@ -1,0 +1,7 @@
+model,n_obs,pseudo_r2
+PPML benchmark (temp only),"43,681",0.526
+Continuous rain,"43,681",0.526
+Heavy-rain dummy,"43,681",0.526
+Rain bins,"43,681",0.526
+IWS-only,"43,681",0.526
+Rain-first baseline (main),"43,681",0.526

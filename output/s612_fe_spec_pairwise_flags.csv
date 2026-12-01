@@ -1,0 +1,9 @@
+model,term,fe_est_FE1_customer_state,fe_est_FE2_seller_state,fe_est_FE3_seller_customer,fe_p_FE1_customer_state,fe_p_FE2_seller_state,fe_p_FE3_seller_customer,sign_flip_fe1_fe2,sign_flip_fe1_fe3,large_shift_fe1_fe2,large_shift_fe1_fe3,bias_risk_flag
+M6,heavy20,-0.0354,-0.0516,-0.0262,0.293,0.00403,0.253,FALSE,FALSE,TRUE,TRUE,TRUE
+M6,iws_ge8,-0.1614,-0.1903,-0.1294,0.0193,0.0245,0.0306,FALSE,FALSE,FALSE,FALSE,FALSE
+M6,temp_c,0.077,0.057,0.0225,0.0069,0.0233,0.00127,FALSE,FALSE,TRUE,TRUE,TRUE
+M6,temp_sq,-0.0017,-0.0011,-6e-4,0.0181,0.122,0.0018,FALSE,FALSE,TRUE,TRUE,TRUE
+M7,heavy20,-0.0726,-0.0952,-0.0541,0.116,0.0403,0.17,FALSE,FALSE,TRUE,TRUE,TRUE
+M7,iws_ge8,-0.2136,-0.3181,-0.2244,0.0171,0.0015,0.00483,FALSE,FALSE,TRUE,FALSE,TRUE
+M7,temp_c,0.0775,0.0575,0.0226,0.00859,0.032,0.0137,FALSE,FALSE,TRUE,TRUE,TRUE
+M7,temp_sq,-0.0017,-0.0011,-6e-4,0.021,0.132,0.0142,FALSE,FALSE,TRUE,TRUE,TRUE

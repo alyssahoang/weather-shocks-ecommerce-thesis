@@ -1,0 +1,2 @@
+event_definition,clustering,joint_prelead_wald,joint_prelead_p_value
+shock_start: heavy20 onset after non-heavy day,Two-way cluster: cd_geocod + order_date,3.518831762021036,8.836608229139081e-4

@@ -1,0 +1,11 @@
+term,weather_x_hedonic
+heavy20,-0.0558 (0.0460)
+heavy20 x hedonic,-0.0742 (0.0865)
+IWS bin = 1,0.0513 (0.0574)
+IWS bin = >=8,-0.1013 (0.1881)
+IWS bin >=8 x hedonic,-0.1441 (0.2244)
+Temperature,0.0330 (0.0250)
+Temperature^2,-0.0010 (0.0006)
+Observations,"2,533,498"
+Pseudo R2,0.374
+Fixed effects,City + Date + Category FE

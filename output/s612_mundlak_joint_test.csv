@@ -1,0 +1,3 @@
+model,n_mean_terms,chisq,df,p_value,reject_5pct,status
+M6,10,229.269,10,1.22e-43,TRUE,estimated
+M7,10,227.962,10,2.3e-43,TRUE,estimated

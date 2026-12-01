@@ -1,0 +1,8 @@
+metric,value
+Unified OpenMeteo source period,2007-01-01 to 2018-12-31
+Cities in unified panel,128
+Rows in unified panel,"561,024"
+Rows in 2007-2016 baseline,"467,584"
+Rows in 2016-2018 delivery window,"140,288"
+Rows in 2017 demand window,"46,720"
+Cities with >=8 historical years,128

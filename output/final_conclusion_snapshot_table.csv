@@ -1,0 +1,9 @@
+item,conclusion,confidence_tier
+Main RQ,"Weather affects demand strongly and delivery conditionally, with logistics-mediated heterogeneity.",Medium-High
+SQ1,Heavy rain reduces per-capita demand by about -8.3% in the main PPML.,High
+SQ2,Routing and shipment frictions are the dominant delivery channel; weather effects are smaller and regime-specific.,Medium
+SQ3,Adaptation model estimated on demand lane (historical exposure interaction).,Low
+H1,Supported,High
+H2,Partially supported,Medium
+H3,Not supported,Medium
+H4,Not supported,Low

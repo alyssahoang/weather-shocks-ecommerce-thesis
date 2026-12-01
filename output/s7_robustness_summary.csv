@@ -1,0 +1,5 @@
+check,metric,value,interpretation
+Mixed-model variants,Max |Delta| vs baseline M7,0.1599,Largest coefficient shift across specification variants.
+Mixed-model variants,Median |Delta| vs baseline M7,0.0097,Typical coefficient shift across specification variants.
+Region-specific consistency,Share of terms with same sign across regions,0.5,Directional consistency under region-specific refits.
+Bootstrap vs Wald intervals,Share of terms with CI overlap,1,Agreement between bootstrap and Wald uncertainty intervals.

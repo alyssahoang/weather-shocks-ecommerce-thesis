@@ -1,0 +1,6 @@
+metric,value
+Heavy20 beta (matched baseline),-0.0932 (-8.90%)
+Heavy20 beta (matched + anomaly),-0.1019 (-9.69%)
+Delta heavy20 beta (+anomaly minus matched baseline),-0.0087 (-0.87 pp on log scale)
+Anomaly beta in matched full-stack,0.0027 (0.27%)
+Anomaly beta in anomaly-only model,-0.0101 (-1.00%)

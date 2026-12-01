@@ -1,0 +1,7 @@
+model,fe_spec,dropped_terms
+M6,FE1_customer_state,
+M6,FE2_seller_state,
+M6,FE3_seller_customer,
+M7,FE1_customer_state,
+M7,FE2_seller_state,
+M7,FE3_seller_customer,

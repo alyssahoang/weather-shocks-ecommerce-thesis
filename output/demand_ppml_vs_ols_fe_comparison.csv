@@ -1,0 +1,4 @@
+model,heavy20_cell,heavy20_beta,approx_pct_effect,n_obs,fit_metric
+PPML FE + offset(log(pop)),-0.0848** (0.0322),-0.0848,-8.134,"43,681",0.526
+OLS FE levels,-0.1010 (0.0671),-0.101,NA,"44,165",0.594
+OLS FE log(1+orders),-0.0234* (0.0107),-0.0234,NA,"44,165",0.526

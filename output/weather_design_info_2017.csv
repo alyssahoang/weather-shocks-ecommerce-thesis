@@ -1,0 +1,2 @@
+iws_k,iws_sum_threshold_mm,zero_rain_threshold_mm,spell_bin_scheme,weather_source,source_start,source_end,n_cities_2017,n_days_2017,n_cityday_2016_2018,pct_cityday_with_hist_exposure,pct_cityday_with_prcp_anom_z
+3,25,1,"0, 1, 2-3, 4-7, >=8 days",OpenMeteo package (weather_history),2007-01-01,2018-12-31,121,365,140288,100,86.77685950413223

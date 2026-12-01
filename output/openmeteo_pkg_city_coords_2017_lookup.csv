@@ -1,0 +1,210 @@
+city_key,cd_geocod,city_lookup,state_lookup,macro_region_lookup,citynorm,latitude,longitude,n_geo_rows
+brasilia|DF,brasilia|DF,brasilia,DF,Center-West,brasilia,-15.817340245481812,-47.936307532950494,12650
+anapolis|GO,anapolis|GO,anapolis,GO,Center-West,anapolis,-16.327947574743177,-48.948641146281574,1094
+aparecida de goiania|GO,aparecida de goiania|GO,aparecida de goiania,GO,Center-West,aparecida de goiania,-16.768368466235035,-49.27257655652549,1017
+goiania|GO,goiania|GO,goiania,GO,Center-West,goiania,-16.68869736913852,-49.26903005751146,6730
+jatai|GO,jatai|GO,jatai,GO,Center-West,jatai,-17.88257922721257,-51.7225481667212,413
+campo grande|MS,campo grande|MS,campo grande,MS,Center-West,campo grande,-20.464895886816766,-54.61126357521652,4322
+cuiaba|MT,cuiaba|MT,cuiaba,MT,Center-West,cuiaba,-15.597025650990583,-56.077593825058585,2548
+rio branco|AC,rio branco|AC,rio branco,AC,North,rio branco,-9.965214805726045,-67.82297619754456,950
+manaus|AM,manaus|AM,manaus,AM,North,manaus,-3.0850972757319783,-60.008683827143166,1973
+ananindeua|PA,ananindeua|PA,ananindeua,PA,North,ananindeua,-1.3649533487105245,-48.40459026059693,590
+belem|PA,belem|PA,belem,PA,North,belem,-1.437880569507883,-48.47144007363828,4201
+porto velho|RO,porto velho|RO,porto velho,RO,North,porto velho,-8.760401193802752,-63.88148789660942,1251
+palmas|TO,palmas|TO,palmas,TO,North,palmas,-10.199656597842171,-48.32551642500955,1129
+maceio|AL,maceio|AL,maceio,AL,Northeast,maceio,-9.64302006633389,-35.728189614702984,2368
+feira de santana|BA,feira de santana|BA,feira de santana,BA,Northeast,feira de santana,-12.252149077990651,-38.95679300346244,1846
+ilheus|BA,ilheus|BA,ilheus,BA,Northeast,ilheus,-14.799152081268645,-39.03639159258051,639
+lauro de freitas|BA,lauro de freitas|BA,lauro de freitas,BA,Northeast,lauro de freitas,-12.885743268174622,-38.31216103474998,793
+salvador|BA,salvador|BA,salvador,BA,Northeast,salvador,-12.971804523472343,-38.467273500000005,11866
+vitoria da conquista|BA,vitoria da conquista|BA,vitoria da conquista,BA,Northeast,vitoria da conquista,-14.856268499999992,-40.84019413056628,1195
+fortaleza|CE,fortaleza|CE,fortaleza,CE,Northeast,fortaleza,-3.753064142102839,-38.52712842473349,5538
+sao luis|MA,sao luis|MA,sao luis,MA,Northeast,sao luis,-2.531329321722123,-44.24963306487679,2794
+joao pessoa|PB,joao pessoa|PB,joao pessoa,PB,Northeast,joao pessoa,-7.1243565401061755,-34.84460425451552,2169
+jaboatao dos guararapes|PE,jaboatao dos guararapes|PE,jaboatao dos guararapes,PE,Northeast,jaboatao dos guararapes,-8.161510882595655,-34.93170291024165,1269
+olinda|PE,olinda|PE,olinda,PE,Northeast,olinda,-7.991132393801877,-34.85260234303774,751
+recife|PE,recife|PE,recife,PE,Northeast,recife,-8.056911308577678,-34.909008842876354,6168
+teresina|PI,teresina|PI,teresina,PI,Northeast,teresina,-5.078785499999993,-42.7916207483552,1843
+natal|RN,natal|RN,natal,RN,Northeast,natal,-5.815059002796834,-35.21568811066569,2171
+aracaju|SE,aracaju|SE,aracaju,SE,Northeast,aracaju,-10.93513572425339,-37.064461345359554,2211
+cascavel|PR,cascavel|PR,cascavel,PR,South,cascavel,-24.95367821426511,-53.46130455981301,1717
+curitiba|PR,curitiba|PR,curitiba,PR,South,curitiba,-25.445219985251697,-49.2734922513568,16593
+foz do iguacu|PR,foz do iguacu|PR,foz do iguacu,PR,South,foz do iguacu,-25.52705619960228,-54.5689029099684,1314
+guarapuava|PR,guarapuava|PR,guarapuava,PR,South,guarapuava,-25.391996254255716,-51.46891711607712,710
+londrina|PR,londrina|PR,londrina,PR,South,londrina,-23.316015252612882,-51.16727205467713,3144
+maringa|PR,maringa|PR,maringa,PR,South,maringa,-23.41838414779071,-51.933225496987696,2920
+ponta grossa|PR,ponta grossa|PR,ponta grossa,PR,South,ponta grossa,-25.092823697753445,-50.159056597636315,1477
+sao jose dos pinhais|PR,sao jose dos pinhais|PR,sao jose dos pinhais,PR,South,sao jose dos pinhais,-25.53066954540477,-49.179516710025396,1460
+bage|RS,bage|RS,bage,RS,South,bage,-31.325849568712457,-54.105360274469895,668
+bento goncalves|RS,bento goncalves|RS,bento goncalves,RS,South,bento goncalves,-29.166463680794095,-51.51434663324826,726
+cachoeirinha|RS,cachoeirinha|RS,cachoeirinha,RS,South,cachoeirinha,-29.93828626390211,-51.08904195878446,829
+canoas|RS,canoas|RS,canoas,RS,South,canoas,-29.91894601666275,-51.17535987643538,1958
+caxias do sul|RS,caxias do sul|RS,caxias do sul,RS,South,caxias do sul,-29.166942480010917,-51.18153267175,2407
+gravatai|RS,gravatai|RS,gravatai,RS,South,gravatai,-29.93439685231791,-51.024907387705,1290
+novo hamburgo|RS,novo hamburgo|RS,novo hamburgo,RS,South,novo hamburgo,-29.6873595,-51.12658388840151,1398
+passo fundo|RS,passo fundo|RS,passo fundo,RS,South,passo fundo,-28.261110401629825,-52.402681301137264,1338
+pelotas|RS,pelotas|RS,pelotas,RS,South,pelotas,-31.755844121011013,-52.33961414501702,2067
+porto alegre|RS,porto alegre|RS,porto alegre,RS,South,porto alegre,-30.037681555914524,-51.19443946182707,13521
+rio grande|RS,rio grande|RS,rio grande,RS,South,rio grande,-32.047841087095826,-52.121962599218016,1458
+santa cruz do sul|RS,santa cruz do sul|RS,santa cruz do sul,RS,South,santa cruz do sul,-29.7168446905795,-52.42892832186271,733
+santa maria|RS,santa maria|RS,santa maria,RS,South,santa maria,-29.69374951595593,-53.80782001442672,2021
+sao leopoldo|RS,sao leopoldo|RS,sao leopoldo,RS,South,sao leopoldo,-29.7676322492995,-51.14453973877531,1154
+viamao|RS,viamao|RS,viamao,RS,South,viamao,-30.078411412072874,-51.07074097765974,862
+balneario camboriu|SC,balneario camboriu|SC,balneario camboriu,SC,South,balneario camboriu,-26.991525191377303,-48.63535404100661,1091
+blumenau|SC,blumenau|SC,blumenau,SC,South,blumenau,-26.90729948102983,-49.08516985382774,2450
+brusque|SC,brusque|SC,brusque,SC,South,brusque,-27.096315793576917,-48.9136601652552,637
+chapeco|SC,chapeco|SC,chapeco,SC,South,chapeco,-27.09857618155871,-52.61773535385783,1121
+criciuma|SC,criciuma|SC,criciuma,SC,South,criciuma,-28.682216033459177,-49.372002533477065,999
+florianopolis|SC,florianopolis|SC,florianopolis,SC,South,florianopolis,-27.590522562155215,-48.52261961878932,4998
+itajai|SC,itajai|SC,itajai,SC,South,itajai,-26.90907313647236,-48.68020892577303,1521
+jaragua do sul|SC,jaragua do sul|SC,jaragua do sul,SC,South,jaragua do sul,-26.48518922555962,-49.08890170284543,801
+joinville|SC,joinville|SC,joinville,SC,South,joinville,-26.294584452954588,-48.84324845954282,2922
+lages|SC,lages|SC,lages,SC,South,lages,-27.81513063007244,-50.32271835018319,925
+palhoca|SC,palhoca|SC,palhoca,SC,South,palhoca,-27.644752347877777,-48.66983860124229,851
+sao jose|SC,sao jose|SC,sao jose,SC,South,sao jose,-27.58469247468376,-48.62368635915535,1793
+tubarao|SC,tubarao|SC,tubarao,SC,South,tubarao,-28.481237041110273,-49.010260430855396,610
+cachoeiro de itapemirim|ES,cachoeiro de itapemirim|ES,cachoeiro de itapemirim,ES,Southeast,cachoeiro de itapemirim,-20.847661215133297,-41.11923705415852,911
+cariacica|ES,cariacica|ES,cariacica,ES,Southeast,cariacica,-20.336194514930835,-40.382572304373994,911
+colatina|ES,colatina|ES,colatina,ES,Southeast,colatina,-19.528322123090284,-40.6354734262362,583
+guarapari|ES,guarapari|ES,guarapari,ES,Southeast,guarapari,-20.660257140047907,-40.4984486701665,486
+linhares|ES,linhares|ES,linhares,ES,Southeast,linhares,-19.388569499999996,-40.06175460610049,735
+serra|ES,serra|ES,serra,ES,Southeast,serra,-20.18858979725453,-40.25538423936764,1609
+vila velha|ES,vila velha|ES,vila velha,ES,Southeast,vila velha,-20.351361237494935,-40.3069643000049,2048
+vitoria|ES,vitoria|ES,vitoria,ES,Southeast,vitoria,-20.292270872612335,-40.2966016882972,3969
+araxa|MG,araxa|MG,araxa,MG,Southeast,araxa,-19.592961571277584,-46.93874835424262,772
+barbacena|MG,barbacena|MG,barbacena,MG,Southeast,barbacena,-21.219907817751764,-43.77271186481027,913
+belo horizonte|MG,belo horizonte|MG,belo horizonte,MG,Southeast,belo horizonte,-19.919392533441076,-43.952597999451726,27805
+betim|MG,betim|MG,betim,MG,Southeast,betim,-19.949719814184306,-44.17270481006335,2176
+contagem|MG,contagem|MG,contagem,MG,Southeast,contagem,-19.92652842976895,-44.04744114424336,4395
+divinopolis|MG,divinopolis|MG,divinopolis,MG,Southeast,divinopolis,-20.142686795171286,-44.889816219573575,1515
+governador valadares|MG,governador valadares|MG,governador valadares,MG,Southeast,governador valadares,-18.8596458127019,-41.95204666665962,1823
+ipatinga|MG,ipatinga|MG,ipatinga,MG,Southeast,ipatinga,-19.46835996419299,-42.55478482776888,1685
+itabira|MG,itabira|MG,itabira,MG,Southeast,itabira,-19.63156669075969,-43.22484603343052,836
+itajuba|MG,itajuba|MG,itajuba,MG,Southeast,itajuba,-22.42576759104965,-45.45569869808486,863
+juiz de fora|MG,juiz de fora|MG,juiz de fora,MG,Southeast,juiz de fora,-21.76025598084141,-43.353844734984335,4680
+lavras|MG,lavras|MG,lavras,MG,Southeast,lavras,-21.24481854922045,-44.99834518942237,695
+manhuacu|MG,manhuacu|MG,manhuacu,MG,Southeast,manhuacu,-20.25623687010066,-42.034032838134735,577
+montes claros|MG,montes claros|MG,montes claros,MG,Southeast,montes claros,-16.728164724796304,-43.863741869553934,2229
+muriae|MG,muriae|MG,muriae,MG,Southeast,muriae,-21.131573906817383,-42.369211756995064,531
+nova lima|MG,nova lima|MG,nova lima,MG,Southeast,nova lima,-19.989306206863183,-43.93209577767673,1069
+patos de minas|MG,patos de minas|MG,patos de minas,MG,Southeast,patos de minas,-18.587706660830488,-46.51439855484099,1141
+pocos de caldas|MG,pocos de caldas|MG,pocos de caldas,MG,Southeast,pocos de caldas,-21.791996940521507,-46.56458007618786,1237
+pouso alegre|MG,pouso alegre|MG,pouso alegre,MG,Southeast,pouso alegre,-22.231636701717576,-45.93253178570302,1145
+ribeirao das neves|MG,ribeirao das neves|MG,ribeirao das neves,MG,Southeast,ribeirao das neves,-19.77665441783661,-44.07323431148095,1118
+santa luzia|MG,santa luzia|MG,santa luzia,MG,Southeast,santa luzia,-19.779775392627144,-43.908118803663086,927
+sao joao del rei|MG,sao joao del rei|MG,sao joao del rei,MG,Southeast,sao joao del rei,-21.130766824562475,-44.248637198723486,743
+sete lagoas|MG,sete lagoas|MG,sete lagoas,MG,Southeast,sete lagoas,-19.458836127259644,-44.242399391761516,1242
+teofilo otoni|MG,teofilo otoni|MG,teofilo otoni,MG,Southeast,teofilo otoni,-17.864180359545948,-41.5077367707764,879
+uberaba|MG,uberaba|MG,uberaba,MG,Southeast,uberaba,-19.752489459274997,-47.935876015609686,2104
+uberlandia|MG,uberlandia|MG,uberlandia,MG,Southeast,uberlandia,-18.91906631099598,-48.27389799480852,4186
+varginha|MG,varginha|MG,varginha,MG,Southeast,varginha,-21.559256331406193,-45.43866778248956,913
+vicosa|MG,vicosa|MG,vicosa,MG,Southeast,vicosa,-20.755091642813206,-42.8806941983054,726
+angra dos reis|RJ,angra dos reis|RJ,angra dos reis,RJ,Southeast,angra dos reis,-23.000402958893567,-44.30761883660752,1087
+araruama|RJ,araruama|RJ,araruama,RJ,Southeast,araruama,-22.869815753171125,-42.329823876168525,745
+barra mansa|RJ,barra mansa|RJ,barra mansa,RJ,Southeast,barra mansa,-22.54053653427779,-44.17326395288248,1206
+belford roxo|RJ,belford roxo|RJ,belford roxo,RJ,Southeast,belford roxo,-22.736996135686777,-43.393962353175475,1245
+cabo frio|RJ,cabo frio|RJ,cabo frio,RJ,Southeast,cabo frio,-22.88062456435746,-42.02844656177851,1394
+campos dos goytacazes|RJ,campos dos goytacazes|RJ,campos dos goytacazes,RJ,Southeast,campos dos goytacazes,-21.760770188408085,-41.3228165179175,2840
+duque de caxias|RJ,duque de caxias|RJ,duque de caxias,RJ,Southeast,duque de caxias,-22.725963374276574,-43.29672472008262,3444
+itaborai|RJ,itaborai|RJ,itaborai,RJ,Southeast,itaborai,-22.748510682509725,-42.86509821877839,592
+macae|RJ,macae|RJ,macae,RJ,Southeast,macae,-22.383090198285828,-41.78583644932316,2136
+mage|RJ,mage|RJ,mage,RJ,Southeast,mage,-22.64353966598876,-43.16132582203065,790
+marica|RJ,marica|RJ,marica,RJ,Southeast,marica,-22.92103545792724,-42.831676962914294,704
+nilopolis|RJ,nilopolis|RJ,nilopolis,RJ,Southeast,nilopolis,-22.8096291881182,-43.41820530260181,1044
+niteroi|RJ,niteroi|RJ,niteroi,RJ,Southeast,niteroi,-22.90287381152991,-43.10109593868643,7563
+nova friburgo|RJ,nova friburgo|RJ,nova friburgo,RJ,Southeast,nova friburgo,-22.283901774725805,-42.53200321396698,1348
+nova iguacu|RJ,nova iguacu|RJ,nova iguacu,RJ,Southeast,nova iguacu,-22.747989031361627,-43.460593979160755,4667
+petropolis|RJ,petropolis|RJ,petropolis,RJ,Southeast,petropolis,-22.504954318599022,-43.17532103247299,2363
+resende|RJ,resende|RJ,resende,RJ,Southeast,resende,-22.4696031021519,-44.45939802213224,988
+rio das ostras|RJ,rio das ostras|RJ,rio das ostras,RJ,Southeast,rio das ostras,-22.514950141946276,-41.93453012711913,1333
+rio de janeiro|RJ,rio de janeiro|RJ,rio de janeiro,RJ,Southeast,rio de janeiro,-22.91453249792253,-43.27278934915458,62149
+sao goncalo|RJ,sao goncalo|RJ,sao goncalo,RJ,Southeast,sao goncalo,-22.82549386096261,-43.02469127355512,4152
+sao joao de meriti|RJ,sao joao de meriti|RJ,sao joao de meriti,RJ,Southeast,sao joao de meriti,-22.78699009671621,-43.372533766881666,1547
+teresopolis|RJ,teresopolis|RJ,teresopolis,RJ,Southeast,teresopolis,-22.41800690541274,-42.96988475779848,1201
+volta redonda|RJ,volta redonda|RJ,volta redonda,RJ,Southeast,volta redonda,-22.507329923812684,-44.09449476039268,2300
+americana|SP,americana|SP,americana,SP,Southeast,americana,-22.73784513775067,-47.32697172090525,1222
+aracatuba|SP,aracatuba|SP,aracatuba,SP,Southeast,aracatuba,-21.208034619481808,-50.44415615820301,1550
+araraquara|SP,araraquara|SP,araraquara,SP,Southeast,araraquara,-21.784063201223372,-48.17401582431185,1903
+araras|SP,araras|SP,araras,SP,Southeast,araras,-22.35760544919495,-47.3807296984534,1033
+aruja|SP,aruja|SP,aruja,SP,Southeast,aruja,-23.400677635624437,-46.32105582477958,721
+assis|SP,assis|SP,assis,SP,Southeast,assis,-22.659158462115528,-50.418475418011866,871
+atibaia|SP,atibaia|SP,atibaia,SP,Southeast,atibaia,-23.121429254305887,-46.55716161679456,1254
+barretos|SP,barretos|SP,barretos,SP,Southeast,barretos,-20.559852374813424,-48.567199712115524,818
+barueri|SP,barueri|SP,barueri,SP,Southeast,barueri,-23.499388624612003,-46.87351462857388,4971
+bauru|SP,bauru|SP,bauru,SP,Southeast,bauru,-22.32876603108947,-49.06523088219722,3270
+birigui|SP,birigui|SP,birigui,SP,Southeast,birigui,-21.29270705145278,-50.34002944475125,750
+botucatu|SP,botucatu|SP,botucatu,SP,Southeast,botucatu,-22.881590931862775,-48.44486409927694,1206
+braganca paulista|SP,braganca paulista|SP,braganca paulista,SP,Southeast,braganca paulista,-22.95008673105777,-46.54144954524207,1565
+caieiras|SP,caieiras|SP,caieiras,SP,Southeast,caieiras,-23.36291607868518,-46.740676507369855,965
+cajamar|SP,cajamar|SP,cajamar,SP,Southeast,cajamar,-23.353281051698858,-46.838351770196105,609
+campinas|SP,campinas|SP,campinas,SP,Southeast,campinas,-22.901782835595228,-47.062564896765494,5478
+caraguatatuba|SP,caraguatatuba|SP,caraguatatuba,SP,Southeast,caraguatatuba,-23.62628928913177,-45.421941738123586,1033
+carapicuiba|SP,carapicuiba|SP,carapicuiba,SP,Southeast,carapicuiba,-23.543871172591604,-46.838234446123394,3637
+catanduva|SP,catanduva|SP,catanduva,SP,Southeast,catanduva,-21.136284790870775,-48.97229502997605,878
+cotia|SP,cotia|SP,cotia,SP,Southeast,cotia,-23.6056552073202,-46.90747693089615,2317
+cruzeiro|SP,cruzeiro|SP,cruzeiro,SP,Southeast,cruzeiro,-22.573811159147336,-44.962795273241404,639
+cubatao|SP,cubatao|SP,cubatao,SP,Southeast,cubatao,-23.89948061163675,-46.424003634350214,867
+diadema|SP,diadema|SP,diadema,SP,Southeast,diadema,-23.68865513668521,-46.61457036641022,2986
+ferraz de vasconcelos|SP,ferraz de vasconcelos|SP,ferraz de vasconcelos,SP,Southeast,ferraz de vasconcelos,-23.54239702282846,-46.37199688972941,1241
+franca|SP,franca|SP,franca,SP,Southeast,franca,-20.534986650607127,-47.39897033659535,2005
+francisco morato|SP,francisco morato|SP,francisco morato,SP,Southeast,francisco morato,-23.28074706190321,-46.74346174163045,773
+franco da rocha|SP,franco da rocha|SP,franco da rocha,SP,Southeast,franco da rocha,-23.321388443125425,-46.724389782814136,1072
+guaratingueta|SP,guaratingueta|SP,guaratingueta,SP,Southeast,guaratingueta,-22.80033491577393,-45.194647427240554,1066
+guaruja|SP,guaruja|SP,guaruja,SP,Southeast,guaruja,-23.983836252486977,-46.2694151458813,2629
+guarulhos|SP,guarulhos|SP,guarulhos,SP,Southeast,guarulhos,-23.448359996393314,-46.51845439355992,11340
+hortolandia|SP,hortolandia|SP,hortolandia,SP,Southeast,hortolandia,-22.88586380485489,-47.20702365650139,1210
+indaiatuba|SP,indaiatuba|SP,indaiatuba,SP,Southeast,indaiatuba,-23.09451629051401,-47.21705935053957,1999
+itanhaem|SP,itanhaem|SP,itanhaem,SP,Southeast,itanhaem,-24.179855538627187,-46.79049637055164,788
+itapecerica da serra|SP,itapecerica da serra|SP,itapecerica da serra,SP,Southeast,itapecerica da serra,-23.712980552873784,-46.8504175085227,1106
+itapetininga|SP,itapetininga|SP,itapetininga,SP,Southeast,itapetininga,-23.58752258405378,-48.0440805483851,958
+itapevi|SP,itapevi|SP,itapevi,SP,Southeast,itapevi,-23.546953327536947,-46.93658703174111,1400
+itaquaquecetuba|SP,itaquaquecetuba|SP,itaquaquecetuba,SP,Southeast,itaquaquecetuba,-23.472339319178705,-46.34645741606179,1733
+itatiba|SP,itatiba|SP,itatiba,SP,Southeast,itatiba,-23.00668419139144,-46.83967901819631,419
+itu|SP,itu|SP,itu,SP,Southeast,itu,-23.272405051618705,-47.30168716762392,1202
+jacarei|SP,jacarei|SP,jacarei,SP,Southeast,jacarei,-23.300147766576305,-45.96143881362631,1657
+jaguariuna|SP,jaguariuna|SP,jaguariuna,SP,Southeast,jaguariuna,-22.69584685206878,-46.98709632278276,637
+jandira|SP,jandira|SP,jandira,SP,Southeast,jandira,-23.541263264857147,-46.904172715611594,1134
+jau|SP,jau|SP,jau,SP,Southeast,jau,-22.290731601722527,-48.55494418903634,982
+jundiai|SP,jundiai|SP,jundiai,SP,Southeast,jundiai,-23.186117026302274,-46.891636620102176,2456
+limeira|SP,limeira|SP,limeira,SP,Southeast,limeira,-22.570432384274994,-47.40746767776562,1072
+lorena|SP,lorena|SP,lorena,SP,Southeast,lorena,-22.737649625728544,-45.1157169240868,748
+mairipora|SP,mairipora|SP,mairipora,SP,Southeast,mairipora,-23.322352248071105,-46.58973137816835,587
+marilia|SP,marilia|SP,marilia,SP,Southeast,marilia,-22.215290927714477,-49.94988372582802,1931
+maua|SP,maua|SP,maua,SP,Southeast,maua,-23.67097142408681,-46.44868541341101,3143
+mogi das cruzes|SP,mogi das cruzes|SP,mogi das cruzes,SP,Southeast,mogi das cruzes,-23.531495222113925,-46.193436352889734,3913
+mogi mirim|SP,mogi mirim|SP,mogi mirim,SP,Southeast,mogi mirim,-22.433359169859767,-46.96292885195563,637
+mogi-guacu|SP,mogi-guacu|SP,mogi-guacu,SP,Southeast,mogi-guacu,-22.355546882688827,-46.940886691928554,550
+osasco|SP,osasco|SP,osasco,SP,Southeast,osasco,-23.53906659811853,-46.788521431184606,7658
+ourinhos|SP,ourinhos|SP,ourinhos,SP,Southeast,ourinhos,-22.9781126894651,-49.87178227269316,838
+paulinia|SP,paulinia|SP,paulinia,SP,Southeast,paulinia,-22.770894166265894,-47.160422981750244,914
+pindamonhangaba|SP,pindamonhangaba|SP,pindamonhangaba,SP,Southeast,pindamonhangaba,-22.93083088913895,-45.45712948143617,1169
+piracicaba|SP,piracicaba|SP,piracicaba,SP,Southeast,piracicaba,-22.72878189757065,-47.64610277130818,1774
+pirassununga|SP,pirassununga|SP,pirassununga,SP,Southeast,pirassununga,-22.000634576848498,-47.42501898644579,630
+praia grande|SP,praia grande|SP,praia grande,SP,Southeast,praia grande,-24.01709733554765,-46.45532707611519,2902
+presidente prudente|SP,presidente prudente|SP,presidente prudente,SP,Southeast,presidente prudente,-22.122076474124697,-51.40012585203008,1753
+ribeirao pires|SP,ribeirao pires|SP,ribeirao pires,SP,Southeast,ribeirao pires,-23.704824389566934,-46.41197282003441,1082
+ribeirao preto|SP,ribeirao preto|SP,ribeirao preto,SP,Southeast,ribeirao preto,-21.183957376849268,-47.80425063328814,5010
+rio claro|SP,rio claro|SP,rio claro,SP,Southeast,rio claro,-22.40481027325298,-47.56544325,1645
+salto|SP,salto|SP,salto,SP,Southeast,salto,-23.197289429794996,-47.29236559270582,845
+santa barbara d'oeste|SP,santa barbara d'oeste|SP,santa barbara d'oeste,SP,Southeast,santa barbara d'oeste,-22.749053880501354,-47.39425429876336,550
+santana de parnaiba|SP,santana de parnaiba|SP,santana de parnaiba,SP,Southeast,santana de parnaiba,-23.461175682209017,-46.87707383671656,2325
+santo andre|SP,santo andre|SP,santo andre,SP,Southeast,santo andre,-23.65981738496159,-46.52401723439612,8049
+santos|SP,santos|SP,santos,SP,Southeast,santos,-23.96453440977514,-46.32694048412063,5000
+sao bernardo do campo|SP,sao bernardo do campo|SP,sao bernardo do campo,SP,Southeast,sao bernardo do campo,-23.708783576214792,-46.56292199999999,9629
+sao caetano do sul|SP,sao caetano do sul|SP,sao caetano do sul,SP,Southeast,sao caetano do sul,-23.623970639631775,-46.56577447558868,2938
+sao carlos|SP,sao carlos|SP,sao carlos,SP,Southeast,sao carlos,-22.01309995809048,-47.89374870110332,2272
+sao joao da boa vista|SP,sao joao da boa vista|SP,sao joao da boa vista,SP,Southeast,sao joao da boa vista,-21.97413355122235,-46.79210807596276,762
+sao jose do rio preto|SP,sao jose do rio preto|SP,sao jose do rio preto,SP,Southeast,sao jose do rio preto,-20.81186358924388,-49.3830290734459,3863
+sao jose dos campos|SP,sao jose dos campos|SP,sao jose dos campos,SP,Southeast,sao jose dos campos,-23.21267152114788,-45.892656786283155,4447
+sao paulo|SP,sao paulo|SP,sao paulo,SP,Southeast,sao paulo,-23.56406410644006,-46.650291477240046,160716
+sao vicente|SP,sao vicente|SP,sao vicente,SP,Southeast,sao vicente,-23.96643384262915,-46.38469285891331,1873
+sorocaba|SP,sorocaba|SP,sorocaba,SP,Southeast,sorocaba,-23.491703388568276,-47.467954058283794,5361
+sumare|SP,sumare|SP,sumare,SP,Southeast,sumare,-22.818792693815887,-47.23614217099826,1375
+suzano|SP,suzano|SP,suzano,SP,Southeast,suzano,-23.54646763188849,-46.31049733077717,2260
+taboao da serra|SP,taboao da serra|SP,taboao da serra,SP,Southeast,taboao da serra,-23.619329800998337,-46.78001178269458,2252
+taubate|SP,taubate|SP,taubate,SP,Southeast,taubate,-23.026416790715036,-45.56234378487376,2688
+ubatuba|SP,ubatuba|SP,ubatuba,SP,Southeast,ubatuba,-23.441645336112845,-45.077753319947206,879
+valinhos|SP,valinhos|SP,valinhos,SP,Southeast,valinhos,-22.970343045061036,-46.99671539832012,721
+varzea paulista|SP,varzea paulista|SP,varzea paulista,SP,Southeast,varzea paulista,-23.21474380248462,-46.83561133787818,292
+vinhedo|SP,vinhedo|SP,vinhedo,SP,Southeast,vinhedo,-23.032727099082468,-46.98209836454457,431
+votorantim|SP,votorantim|SP,votorantim,SP,Southeast,votorantim,-23.543651509461846,-47.45366558408708,794

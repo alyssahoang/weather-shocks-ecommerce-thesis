@@ -1,0 +1,3 @@
+condition,mean_orders_city_day,mean_orders_per_million,effect_vs_baseline_orders,effect_vs_baseline_pct
+No heavy rain (baseline),0.612,0.86,NA,NA
+Heavy rain (implied by PPML ratio),0.561,0.78,-0.051,-8.29

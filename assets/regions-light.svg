@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 350" width="960" height="350" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img"><title>A clear drop appears only in the South and Southeast</title>
+<rect width="960" height="350" fill="#ffffff"/>
+<text x="24.0" y="38.0" font-size="22" text-anchor="start" font-weight="600" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#191919">A clear drop appears only in the South and Southeast</text>
+<text x="24.0" y="62.0" font-size="15" text-anchor="start" font-weight="400" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#666666">Change in orders on a heavy-rain day, by region. Ranges beyond the axis are cut</text>
+<line x1="433.5" y1="88.0" x2="433.5" y2="310.0" stroke="#b8bec6" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="176.0" y="119.0" font-size="15" text-anchor="end" font-weight="400" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#191919">South</text>
+<line x1="281.3" y1="114.0" x2="412.4" y2="114.0" stroke="#257de0" stroke-width="3" stroke-linecap="round"/>
+<circle cx="340.0" cy="114" r="7" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="892.0" y="119.0" font-size="15" text-anchor="start" font-weight="600" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#191919">−23%</text>
+<text x="176.0" y="161.0" font-size="15" text-anchor="end" font-weight="400" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#191919">Southeast</text>
+<line x1="362.7" y1="156.0" x2="427.6" y2="156.0" stroke="#257de0" stroke-width="3" stroke-linecap="round"/>
+<circle cx="393.7" cy="156" r="7" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="892.0" y="161.0" font-size="15" text-anchor="start" font-weight="600" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#191919">−10%</text>
+<text x="176.0" y="203.0" font-size="15" text-anchor="end" font-weight="400" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#191919">North</text>
+<line x1="241.0" y1="198.0" x2="719.4" y2="198.0" stroke="#b8bec6" stroke-width="3" stroke-linecap="round"/>
+<circle cx="411.8" cy="198" r="7" fill="#b8bec6" stroke="#ffffff" stroke-width="2"/>
+<text x="892.0" y="203.0" font-size="15" text-anchor="start" font-weight="600" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#191919">−5%</text>
+<text x="176.0" y="245.0" font-size="15" text-anchor="end" font-weight="400" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#191919">Center-West</text>
+<line x1="361.3" y1="240.0" x2="874.3" y2="240.0" stroke="#b8bec6" stroke-width="3" stroke-linecap="round"/>
+<circle cx="559.1" cy="240" r="7" fill="#b8bec6" stroke="#ffffff" stroke-width="2"/>
+<text x="892.0" y="245.0" font-size="15" text-anchor="start" font-weight="600" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#191919">+31%</text>
+<text x="176.0" y="287.0" font-size="15" text-anchor="end" font-weight="400" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#191919">Northeast</text>
+<line x1="428.0" y1="282.0" x2="760.6" y2="282.0" stroke="#b8bec6" stroke-width="3" stroke-linecap="round"/>
+<circle cx="569.4" cy="282" r="7" fill="#b8bec6" stroke="#ffffff" stroke-width="2"/>
+<text x="892.0" y="287.0" font-size="15" text-anchor="start" font-weight="600" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#191919">+33%</text>
+<text x="230.6" y="334.0" font-size="13" text-anchor="middle" font-weight="400" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#666666">−50%</text>
+<text x="433.5" y="334.0" font-size="13" text-anchor="middle" font-weight="400" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#666666">no change</text>
+<text x="636.5" y="334.0" font-size="13" text-anchor="middle" font-weight="400" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#666666">+50%</text>
+<text x="839.4" y="334.0" font-size="13" text-anchor="middle" font-weight="400" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#666666">+100%</text>
+<circle cx="32" cy="329" r="6" fill="#257de0"/>
+<text x="44.0" y="334.0" font-size="13" text-anchor="start" font-weight="400" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#666666">range excludes zero</text>
+</svg>

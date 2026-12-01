@@ -1,0 +1,6 @@
+assumption,diagnostic,result,verdict
+As-if random weather timing (conditional on FE and controls),"Permutation placebos (within-city, within-month) + lead-only placebo",Permuted-city p=0.781; permuted-month p=0.561; lead-only p=0.048.,Plausible
+Limited anticipation / parallel trends around shock onsets,Joint pre-lead test and HonestDiD breakdown point,Joint pre-lead p=0.001; HonestDiD breakdown M~0.13.,Sensitive
+Limited cross-city interference (SUTVA-style concern),Panel D nearest-neighbor heavy-rain placebo in main PPML stack,Own heavy beta=-0.109 (p=0.031); neighbor beta=0.037 (p=0.432).,Supports limited spillover
+PPML suitability for zero-heavy count outcomes,Overdispersion/zero-support checks + Chen-Roth scale diagnostic,log-like heavy20 scale shift=317.2%; PPML heavy20 remains stable in FE sweeps.,Supports PPML as main estimand model
+Inference contract consistency across demand models,Single demand VCOV contract used in PPML and FE checks,Two-way cluster: cd_geocod + order_date,Implemented

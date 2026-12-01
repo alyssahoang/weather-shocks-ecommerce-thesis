@@ -1,0 +1,2 @@
+cities,city_days,orders,days_without_orders,heavy_days,orders_on_heavy_days,orders_lost_if_causal,cities_without_past_rain
+121,44165,26803,0.72745386618363,1649,784,69.4145927066445,16

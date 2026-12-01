@@ -1,0 +1,10 @@
+lane,panel,family,scope,subgroup,specification,term,beta,se,p_value,p_adj_bh,approx_pct,n_obs,support_flag,notes
+demand,A_threshold_coding,heavy_dummy,pooled,all,heavy15 + temp + temp_sq,heavy_threshold,-0.04371012305321829,NA,NA,NA,-4.277,43681,ok,Heavy threshold sweep
+demand,A_threshold_coding,heavy_dummy,pooled,all,heavy20 + temp + temp_sq,heavy_threshold,-0.0848364497494983,NA,NA,NA,-8.134,43681,ok,Heavy threshold sweep
+demand,A_threshold_coding,heavy_dummy,pooled,all,heavy25 + temp + temp_sq,heavy_threshold,-0.09723598692945282,NA,NA,NA,-9.266,43681,ok,Heavy threshold sweep
+demand,A_threshold_coding,heavy_dummy,pooled,all,"IWS(3,20)",heavy20,-0.0864,0.034,0.01099,NA,-8.275,43681,ok,IWS threshold sweep
+demand,A_threshold_coding,iws_bin,pooled,all,"IWS(3,20)",iws_ge8,-0.1548,0.0968,0.1096,NA,-14.341,43681,ok,IWS threshold sweep
+demand,A_threshold_coding,heavy_dummy,pooled,all,"IWS(3,25)",heavy20,-0.0865,0.0354,0.01455,NA,-8.286,43681,ok,IWS threshold sweep
+demand,A_threshold_coding,iws_bin,pooled,all,"IWS(3,25)",iws_ge8,-0.1592,0.142,0.26212,NA,-14.721,43681,ok,IWS threshold sweep
+demand,A_threshold_coding,heavy_dummy,pooled,all,"IWS(3,30)",heavy20,-0.0899,0.0364,0.01351,NA,-8.593,43681,ok,IWS threshold sweep
+demand,A_threshold_coding,iws_bin,pooled,all,"IWS(3,30)",iws_ge8,-0.0242,0.2218,0.91326,NA,-2.387,43681,ok,IWS threshold sweep
